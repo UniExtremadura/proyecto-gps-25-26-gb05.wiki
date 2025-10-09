@@ -26,7 +26,7 @@ Esta hoja de cálculo, "Hoja de control de horas", registra las horas de trabajo
 - **Actividades SCRUM**: Horas dedicadas a actividades SCRUM.
 - **Totales**: La suma total de las horas.
 El propósito de la hoja de cálculo es controlar las horas de trabajo de los participantes, desglosadas por diferentes tipos de actividades.
-![alt](url)
+![alt](https://private-user-images.githubusercontent.com/127398523/499409773-83b03a13-3f35-4fc7-a4db-a445f35c82d6.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjAwMjE0MjcsIm5iZiI6MTc2MDAyMTEyNywicGF0aCI6Ii8xMjczOTg1MjMvNDk5NDA5NzczLTgzYjAzYTEzLTNmMzUtNGZjNy1hNGRiLWE0NDVmMzVjODJkNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUxMDA5JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MTAwOVQxNDQ1MjdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01ZmI4ODE3YjdmN2RkNTlhNWMxOGJjOWY2MTdhYTdkMjQxOGRiM2M0MmQxYThjOTc4YjJiYWQyY2E1MWQ0NWQ3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Ig94-0zcJpLDgU0dIQ5Y2I2GMibor1a3IqKWYNwx2E4)
 
 # Selección final de requisitos
 
