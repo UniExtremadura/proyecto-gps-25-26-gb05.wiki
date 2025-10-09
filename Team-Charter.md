@@ -10,7 +10,7 @@
 - Se organizará una reunión presencial en el horario de las clases de laboratorio de la asignatura.
 - Se organizará una reunión telemática de unos 15 minutos a través de Discord cada sábado para que cada miembro informe al resto del grupo de su progreso en las tareas que tenga asignadas.
 
-### Horarios y disponibilidad
+## Horarios y disponibilidad
 
 - Todos los integrantes del grupo estarán disponibles para la respuesta de dudas sobre su trabajo en el siguiente horario:
     - L-V 10:00 a 13:00
