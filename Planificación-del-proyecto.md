@@ -1,4 +1,4 @@
-![alt](url)# Modelo de proceso de desarrollo
+# Modelo de proceso de desarrollo
 El equipo ha barajado distintos modelos a la hora de desarrollar el producto. Entre estos modelos destacan: Modelo convencional, proceso unificado y SCRUM.
 
 Dentro de estas opciones se han identificado las distintas ventajas e inconvenientes que cada uno de ellos presenta para así poder elegir el que mejor se adecúe al equipo de desarrollo.
