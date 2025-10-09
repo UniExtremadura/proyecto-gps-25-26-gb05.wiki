@@ -51,4 +51,3 @@
 ## Visibilidad y seguimiento
 
 - Cada integrante, en caso de estar trabajando en alguna de las funcionalidades del proyecto, deberá actualizar de forma periódica la rama correspondiente a esa funcionalidad para evitar conflictos con el trabajo de algún otro miembro.
-[[https://postimg.cc/QVVDhw76]]
