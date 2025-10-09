@@ -26,7 +26,7 @@ Esta hoja de cálculo, "Hoja de control de horas", registra las horas de trabajo
 - **Actividades SCRUM**: Horas dedicadas a actividades SCRUM.
 - **Totales**: La suma total de las horas.
 El propósito de la hoja de cálculo es controlar las horas de trabajo de los participantes, desglosadas por diferentes tipos de actividades.
-
+![alt](url)
 
 # Selección final de requisitos
 
