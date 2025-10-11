@@ -1,7 +1,7 @@
 
 <div align="center">
   
-**Undersounds** | Proyecto GPS y ASEE
+**UnderSounds** | Proyecto GPS y ASEE
   
 ---
   
@@ -19,5 +19,5 @@
  Miguel Alejandro García Sevilla
 
 ---
-© 2025 **Undersounds** - Universidad de Extremadura - Curso 2025/2026
+© 2025 **UnderSounds** - Universidad de Extremadura - Curso 2025/2026
 </div>
