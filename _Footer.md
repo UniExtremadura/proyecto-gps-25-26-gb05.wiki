@@ -1,11 +1,11 @@
 
 <div align="center">
   
-**Undersounds** | Gestión de Proyectos Software
+**Undersounds** | Proyecto GPS y ASEE
   
 ---
   
-**Equipo de Desarrollo:**
+### **Equipo de Desarrollo:**
   
 
  Alejandro Paniagua García
@@ -19,5 +19,5 @@
  Miguel Alejandro García Sevilla
 
 ---
-© 2025 **Undersounds**
+© 2025 **Undersounds** - Universidad de Extremadura - Curso 2025/2026
 </div>
