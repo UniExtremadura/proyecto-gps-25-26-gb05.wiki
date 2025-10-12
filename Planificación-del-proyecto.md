@@ -69,7 +69,7 @@ El propósito de la hoja de cálculo es controlar las horas de trabajo de los pa
 
 # Selección final de requisitos
 
-Con la priorización final de los requisitos utilizando la Escala MoSCoW, se ha definido con claridad el alcance del producto. Los elementos clasificados como MUST HAVE son los requisitos fundamentales e imprescindibles que el producto debe incluir para ser viable y funcional en su primera versión. Estos, como el registro, inicio de sesión (HU-01, HU-02) y la subida de contenido (HU-04). Los requisitos SHOULD HAVE se consideran de alta importancia y se incluirán si el tiempo lo permite, mientras que los COULD HAVE son deseables pero de baja prioridad inmediata. Finalmente, los elementos marcados como WILL NOT HAVE se han descartado de este backlog y del alcance del proyecto actual, asegurando así que el equipo se concentre exclusivamente en entregar el máximo valor en el menor tiempo posible.
+Con la priorización final de los requisitos utilizando la **Escala MoSCoW**, se ha definido con claridad el alcance del producto. Los elementos clasificados como **MUST HAVE** son los requisitos fundamentales e imprescindibles que el producto debe incluir para ser viable y funcional en su primera versión. Estos, como el registro, inicio de sesión (HU-01, HU-02) y la subida de contenido (HU-04). Los requisitos **SHOULD HAVE** se consideran de alta importancia y se incluirán si el tiempo lo permite, mientras que los **COULD HAVE** son deseables pero de baja prioridad inmediata. Finalmente, los elementos marcados como **WILL NOT HAVE** se han descartado de este backlog y del alcance del proyecto actual, asegurando así que el equipo se concentre exclusivamente en entregar el máximo valor en el menor tiempo posible.
 
 Los requisitos a implementar son los siguientes:
 
@@ -101,18 +101,18 @@ Los requisitos a implementar son los siguientes:
 | HU-21 | Personalizar el perfil de usuario. | 3 | **COULD HAVE** | Viable |
 | HU-24 | Buscar usuarios por diferentes filtros. | 3 | **COULD HAVE** | Viable |
 
-Los requisitos que hemos decidido que no implementaremos en el proyecto son los últimos cuatro mostrados en product backlog(**HU-26, HU-27, HU-28, HU-29**). 
+Los requisitos que hemos decidido que no implementaremos en el proyecto son los últimos cuatro mostrados en product backlog(**HU-26, HU-27, HU-28, HU-29**). A continuación se explicarán los motivos de por qué se han dejado fuera del alcance del proyecto. 
 
-La implementación del requisito **HU-26** supondría añadir estándares de accesibilidad (como WCAG), estos requieren un esfuerzo significativo y revisión en todo el sistema. 
+* La implementación del requisito **HU-26** supondría añadir estándares de accesibilidad (como WCAG), estos requieren un esfuerzo significativo y revisión en todo el sistema. 
 
-El requisito **HU-27**, aunque es un requisito estructural, no se implementará en esta etapa debido a que queremos centrarnos en la gestión de venta de productos fisicos, no en la gestión de reseñas y valoraciones de los mismos.
+* El requisito **HU-27**, aunque es un requisito estructural, no se implementará en esta etapa debido a que queremos centrarnos en la gestión de venta de productos fisicos, no en la gestión de reseñas y valoraciones de los mismos.
 
-Con respecto al requisito **HU-28**, el implementar un historial de versiones supondría una gran inversión de tiempo y conocimientos complejos para poder guardar, acceder y cambiar las distintas versiones que se hicieron.
+* Con respecto al requisito **HU-28**, el implementar un historial de versiones supondría una gran inversión de tiempo y conocimientos complejos para poder guardar, acceder y cambiar las distintas versiones que se hicieron.
 
-Para finalizar, el requisito **HU-29** no se implementará debido a que se necesita un conocimiento que ninguno de los integrantes del grupo tiene actualmente. Ponerse a aprender el funcionamiento de un chatbot añadiría horas extras, posibles retrasos y la calidad del mismo sería muy baja. 
+* Para finalizar, el requisito **HU-29** no se implementará debido a que se necesita un conocimiento que ninguno de los integrantes del grupo tiene actualmente. Ponerse a aprender el funcionamiento de un chatbot añadiría horas extras, posibles retrasos y la calidad del mismo sería muy baja. 
 
 # Planificación de tareas
-Hemos definido un plan de trabajo basado en tres ciclos de desarrollo (Sprints). Durante la planificación de cada Sprint, se distribuirán los requisitos entre los integrantes del equipo. Las tareas se abordarán de forma individual o en pares, según sea necesario para equilibrar la dificultad y la carga de trabajo. Como regla estricta de planificación, nos aseguraremos de que la suma de las estimaciones en Horas-Hombre de las tareas asignadas a cualquier desarrollador no supere su capacidad de trabajo semanal disponible, evitando la sobrecarga.
+Hemos definido un plan de trabajo basado en tres ciclos de desarrollo **(Sprints)**. Durante la planificación de cada Sprint, se distribuirán los requisitos entre los integrantes del equipo. Las tareas se abordarán de forma individual o en pares, según sea necesario para equilibrar la dificultad y la carga de trabajo. Como regla estricta de planificación, nos aseguraremos de que la suma de las estimaciones en Horas-Hombre de las tareas asignadas a cualquier desarrollador no supere su capacidad de trabajo semanal disponible, evitando la sobrecarga. Cunado empiece el desarrollo los sprints empezarán los miercoles y acabarán el miercoles siguiente.
 
 La división de los requisitos por cada sprint es el siguiente:
 
@@ -144,7 +144,6 @@ La división de los requisitos por cada sprint es el siguiente:
 | HU-21 | Personalizar el perfil de usuario. | 3 | 3 | Miguel Alejandro |
 | HU-24 | Buscar usuarios por diferentes filtros. | 3 | 4 | Pablo-Alejandro Paniagua |
 
-(entre los 3 sprints, de miércoles a miércoles)
 
 # Estudio de viabilidad
 
