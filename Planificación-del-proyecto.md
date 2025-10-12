@@ -162,23 +162,23 @@ Las líneas negras enmarcan la disponibilidad del recurso y el relleno verde ind
 
 - **Alejandro Paniagua García — Product Owner (PO).**
     
-    <img width="1919" height="759" alt="image" src="https://github.com/user-attachments/assets/ed4f588a-b351-4970-8f05-98620c8dc208" />
+    <img width="750" height="465" alt="image" src="https://github.com/user-attachments/assets/ed4f588a-b351-4970-8f05-98620c8dc208" />
     
 - **Miguel Alejandro García Sevilla — Scrum Master.**
     
-    <img width="1918" height="760" alt="image" src="https://github.com/user-attachments/assets/281a4cb1-b21d-4608-a39e-0a340ba79a7a" />
+    <img width="750" height="465" alt="image" src="https://github.com/user-attachments/assets/281a4cb1-b21d-4608-a39e-0a340ba79a7a" />
     
 - **Iván Ruiz López — Tech Lead (TL)**.
     
-    <img width="1918" height="763" alt="image" src="https://github.com/user-attachments/assets/944be928-1a71-4b54-a29f-ae3cff4d5671" />
+    <img width="750" height="465" alt="image" src="https://github.com/user-attachments/assets/944be928-1a71-4b54-a29f-ae3cff4d5671" />
     
 - **Pablo Rebanales Álvarez — DevOps/QA**.
     
-    <img width="1916" height="760" alt="image" src="https://github.com/user-attachments/assets/48e8c67f-5ba1-408e-8c42-1df93f0807cc" />
+    <img width="750" height="465" alt="image" src="https://github.com/user-attachments/assets/48e8c67f-5ba1-408e-8c42-1df93f0807cc" />
     
 - **Daniel Barrantes Pulido — Developer**.
     
-    <img width="1919" height="761" alt="image" src="https://github.com/user-attachments/assets/eb2262d3-735f-470c-9c7e-64d75c3dbecd" />
+    <img width="750" height="465" alt="image" src="https://github.com/user-attachments/assets/eb2262d3-735f-470c-9c7e-64d75c3dbecd" />
     
 Comprobándose que el proyecto también es viable para cada uno de los roles del equipo.
 
@@ -191,9 +191,9 @@ Tras la información recopilada en el software ProjectLibre, se esperar que cada
 - **Pablo Rebanales Álvarez — DevOps/QA:** 725,00€.
 - **Daniel Barrantes Pulido — Developer:** 580,00€.
 
-<img width="1918" height="347" alt="image" src="https://github.com/user-attachments/assets/cff1af27-feda-458d-8837-4ab59483b739" />
+<img width="750" height="347" alt="image" src="https://github.com/user-attachments/assets/cff1af27-feda-458d-8837-4ab59483b739" />
 
 Por lo tanto, se espera que el coste del proyecto en conjunto sea de unos **4475,00€**.
 
-<img width="1512" height="312" alt="image" src="https://github.com/user-attachments/assets/dd0df1d9-0dce-4ae7-b665-15451271979d" />
+<img width="750" height="312" alt="image" src="https://github.com/user-attachments/assets/dd0df1d9-0dce-4ae7-b665-15451271979d" />
 
