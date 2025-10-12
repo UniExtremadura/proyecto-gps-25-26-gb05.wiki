@@ -146,6 +146,41 @@ La división de los requisitos por cada sprint es el siguiente:
 
 
 # Estudio de viabilidad
+## Viabilidad general
+La estimación de la capacidad del equipo nos ha arrojado una cifra de 8,4 horas/hombre x día, lo que significa que para cada sprint de 5 días, el equipo tiene una capacidad de 42 horas.
+
+Si comparamos esta cifra, con las horas que se estimaron que supondría completar cada uno de los requisitos de cada sprint, podemos obtener la siguiente gráfica:
+
+<img width="750" height="465" alt="image" src="https://github.com/user-attachments/assets/9ecb1608-dcc8-4206-8526-2d8c9bba3b70" />
+
+Pudiéndose apreciar que las horas estimadas para cada sprint son siempre inferiores a 42 horas, por lo que en términos generales, el proyecto parece viable.
+
+## Viabilidad por rol
+Para apreciar la viabilidad de cada rol, se hace uso de la herramienta de vista de “Histogramas” por recurso que provee el software ProjectLibre. 
+
+Las líneas negras enmarcan la disponibilidad del recurso y el relleno verde indica el esfuerzo estimado que se espera tenga el rol durante las fechas indicadas, por lo que si está por debajo de la línea negra significa que es viable el trabajo que se le ha asignado.
+
+- **Alejandro Paniagua García — Product Owner (PO).**
+    
+    <img width="1919" height="759" alt="image" src="https://github.com/user-attachments/assets/ed4f588a-b351-4970-8f05-98620c8dc208" />
+    
+- **Miguel Alejandro García Sevilla — Scrum Master.**
+    
+    <img width="1918" height="760" alt="image" src="https://github.com/user-attachments/assets/281a4cb1-b21d-4608-a39e-0a340ba79a7a" />
+    
+- **Iván Ruiz López — Tech Lead (TL)**.
+    
+    <img width="1918" height="763" alt="image" src="https://github.com/user-attachments/assets/944be928-1a71-4b54-a29f-ae3cff4d5671" />
+    
+- **Pablo Rebanales Álvarez — DevOps/QA**.
+    
+    <img width="1916" height="760" alt="image" src="https://github.com/user-attachments/assets/48e8c67f-5ba1-408e-8c42-1df93f0807cc" />
+    
+- **Daniel Barrantes Pulido — Developer**.
+    
+    <img width="1919" height="761" alt="image" src="https://github.com/user-attachments/assets/eb2262d3-735f-470c-9c7e-64d75c3dbecd" />
+    
+Comprobándose que el proyecto también es viable para cada uno de los roles del equipo.
 
 # Coste del proyecto
 Tras la información recopilada en el software ProjectLibre, se esperar que cada rol del equipo suponga el siguiente coste para el proyecto:
@@ -156,45 +191,9 @@ Tras la información recopilada en el software ProjectLibre, se esperar que cada
 - **Pablo Rebanales Álvarez — DevOps/QA:** 725,00€.
 - **Daniel Barrantes Pulido — Developer:** 580,00€.
 
-![image.png](attachment:f576ca0a-16ab-4d16-a576-993520903ba2:image.png)
+<img width="1918" height="347" alt="image" src="https://github.com/user-attachments/assets/cff1af27-feda-458d-8837-4ab59483b739" />
 
 Por lo tanto, se espera que el coste del proyecto en conjunto sea de unos **4475,00€**.
 
-## Viabilidad general
+<img width="1512" height="312" alt="image" src="https://github.com/user-attachments/assets/dd0df1d9-0dce-4ae7-b665-15451271979d" />
 
-La estimación de la capacidad del equipo nos ha arrojado una cifra de 8,4 horas/hombre x día, lo que significa que para cada sprint de 5 días, el equipo tiene una capacidad de 42 horas.
-
-Si comparamos esta cifra, con las horas que se estimaron que supondría completar cada uno de los requisitos de cada sprint, podemos obtener la siguiente gráfica:
-
-![image.png](attachment:19498ebb-f966-40b7-933b-684303728042:image.png)
-
-Pudiéndose apreciar que las horas estimadas para cada sprint son siempre inferiores a 42 horas, por lo que en términos generales, el proyecto parece viable.
-
-## Viabilidad por rol
-
-Para apreciar la viabilidad de cada rol, se hace uso de la herramienta de vista de “Histogramas” por recurso que provee el software ProjectLibre. 
-
-Las líneas negras enmarcan la disponibilidad del recurso y el relleno verde indica el esfuerzo estimado que se espera tenga el rol durante las fechas indicadas, por lo que si está por debajo de la línea negra significa que es viable el trabajo que se le ha asignado.
-
-- **Alejandro Paniagua García — Product Owner (PO).**
-    
-    ![image.png](attachment:a2c6df99-6f49-4023-ac4f-0c95d4734097:image.png)
-    
-- **Miguel Alejandro García Sevilla — Scrum Master.**
-    
-    ![image.png](attachment:fc2ac629-edad-43d3-b8c9-483fa0043e09:image.png)
-    
-- **Iván Ruiz López — Tech Lead (TL)**.
-    
-    ![image.png](attachment:87873ef6-ab19-4842-8f74-727dd328ccc6:image.png)
-    
-- **Pablo Rebanales Álvarez — DevOps/QA**.
-    
-    ![image.png](attachment:0127c70c-3649-4df5-acea-269f59b57e2d:image.png)
-    
-- **Daniel Barrantes Pulido — Developer**.
-    
-    ![image.png](attachment:7cf96286-c63c-4b19-ba66-42f57c7f1519:image.png)
-    
-
-Comprobándose que el proyecto también es viable para cada uno de los roles del equipo.
