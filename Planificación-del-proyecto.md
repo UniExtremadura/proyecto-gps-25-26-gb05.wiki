@@ -101,7 +101,7 @@ Los requisitos a implementar son los siguientes:
 | HU-21 | Personalizar el perfil de usuario. | 3 | **COULD HAVE** | Viable |
 | HU-24 | Buscar usuarios por diferentes filtros. | 3 | **COULD HAVE** | Viable |
 
-Los requisitos que hemos decidido que no implementaremos en el proyecto son los últimos cuatro mostrados en product backlog(**HU-26, HU-27, HU-28, HU-29**). A continuación se explicarán los motivos de por qué se han dejado fuera del alcance del proyecto. 
+Los requisitos que hemos decidido que no implementaremos en el proyecto son los últimos cuatro mostrados en product backlog(**HU-26, HU-27, HU-28, HU-29**). A continuación, se explicarán los motivos de por qué se han dejado fuera del alcance del proyecto. 
 
 * La implementación del requisito **HU-26** supondría añadir estándares de accesibilidad (como WCAG), estos requieren un esfuerzo significativo y revisión en todo el sistema. 
 
@@ -112,38 +112,37 @@ Los requisitos que hemos decidido que no implementaremos en el proyecto son los 
 * Para finalizar, el requisito **HU-29** no se implementará debido a que se necesita un conocimiento que ninguno de los integrantes del grupo tiene actualmente. Ponerse a aprender el funcionamiento de un chatbot añadiría horas extras, posibles retrasos y la calidad del mismo sería muy baja. 
 
 # Planificación de tareas
-Hemos definido un plan de trabajo basado en tres ciclos de desarrollo **(Sprints)**. Durante la planificación de cada Sprint, se distribuirán los requisitos entre los integrantes del equipo. Las tareas se abordarán de forma individual o en pares, según sea necesario para equilibrar la dificultad y la carga de trabajo. Como regla estricta de planificación, nos aseguraremos de que la suma de las estimaciones en Horas-Hombre de las tareas asignadas a cualquier desarrollador no supere su capacidad de trabajo semanal disponible, evitando la sobrecarga. Cunado empiece el desarrollo los sprints empezarán los miercoles y acabarán el miercoles siguiente.
+Hemos definido un plan de trabajo basado en tres ciclos de desarrollo **(Sprints)**. Durante la planificación de cada Sprint, se distribuirán los requisitos entre los integrantes del equipo. Las tareas se abordarán de forma individual o en pares, según sea necesario para equilibrar la dificultad y la carga de trabajo. Como regla estricta de planificación, nos aseguraremos de que la suma de las estimaciones en Horas-Hombre de las tareas asignadas a cualquier desarrollador no supere su capacidad de trabajo semanal disponible, evitando la sobrecarga. Cuando empiece el desarrollo, los sprints se harán de miércoles a miércoles.
 
-La división de los requisitos por cada sprint es el siguiente:
+La división de los requisitos por sprint es la siguiente:
 
-| Identificador | Definición | Prioridad | Horas-Hombre | Asignados |
-| :-----------: | :----------------------------------------- | :--------: | :----------: | :--------: |
-| HU-01 | Registrarse mediante OAuth. | 10 | 4 | Alejandro Paniagua-Ivan |
-| HU-02 | Iniciar sesión mediante OAuth. | 10 | 4 | Alejandro Paniagua-Ivan |
-| HU-04 | Subir canciones y/o álbumes. | 10 | 5 | Miguel Alejandro |
-| HU-06 | Modificar datos personales. | 10 | 3 | Pablo |
-| HU-07 | Visualizar la información de un producto. | 9 | 4 | Daniel |
-| HU-08 | Modificar un lanzamiento (canción o álbum). | 9 | 3 | Daniel |
-| HU-13 | Darse de baja (eliminar cuenta). | 7 | 1 | Ivan |
-| HU-14 | Buscar productos por diferentes filtros. | 6 | 4 | Pablo |
-| HU-03 | Comprar un producto. | 10 | 7 | Miguel Alejandro |
-| HU-09 | Poner a la venta merchandising. | 8 | 6 | Pablo |
-| HU-11 | Reproducir lanzamientos en soporte digital. | 7 | 6 | Daniel |
-| HU-16 | Eliminar un producto. | 6 | 1 | Miguel Alejandro |
-| HU-17 | Consultar el centro de ayuda para resolver dudas. | 4 | 3 | Alejandro Paniagua |
-| HU-18 | Recibir notificaciones sobre lanzamientos o eventos. | 4 | 4 | Alejandro Paniagua |
-| HU-19 | Crear una lista de productos deseados. | 4 | 2 | Pablo |
-| HU-22 | Crear una lista de reproducción. | 3 | 2 | Ivan |
-| HU-23 | Calificar o reseñar un lanzamiento. | 3 | 2 | Daniel |
-| HU-25 | Gestionar el envío de un producto. | 3 | 5 | Ivan |
-| HU-05 | Visualizar el perfil de un artista. | 10 | 4 | Daniel |
-| HU-10 | Buscar a artistas por diferentes filtros. | 7 | 4 | Pablo-Ivan |
-| HU-12 | Obtener estadísticas y el rendimiento de los lanzamientos. | 7 | 10 | Ivan-Alejandro Paniagua |
-| HU-15 | Personalizar el perfil de artista. | 6 | 3 | Daniel |
-| HU-20 | Visualizar el perfil de un usuario. | 3 | 3 | Miguel Alejandro |
-| HU-21 | Personalizar el perfil de usuario. | 3 | 3 | Miguel Alejandro |
-| HU-24 | Buscar usuarios por diferentes filtros. | 3 | 4 | Pablo-Alejandro Paniagua |
-
+| Identificador | Definición | Sprint | Asignados |
+| :-----------: | :----------------------------------------- | :----: | :-----------------------: |
+| HU-01 | Registrarse mediante OAuth. | 1 | Alejandro Paniagua-Iván |
+| HU-02 | Iniciar sesión mediante OAuth. | 1 | Alejandro Paniagua-Iván |
+| HU-04 | Subir canciones y/o álbumes. | 1 | Miguel Alejandro |
+| HU-06 | Modificar datos personales. | 1 | Pablo |
+| HU-07 | Visualizar la información de un producto. | 1 | Daniel |
+| HU-08 | Modificar un lanzamiento (canción o álbum). | 1 | Daniel |
+| HU-13 | Darse de baja (eliminar cuenta). | 1 | Iván |
+| HU-14 | Buscar productos por diferentes filtros. | 1 | Pablo |
+| HU-03 | Comprar un producto. | 2 | Miguel Alejandro |
+| HU-09 | Poner a la venta merchandising. | 2 | Pablo |
+| HU-11 | Reproducir lanzamientos en soporte digital. | 2 | Daniel |
+| HU-16 | Eliminar un producto. | 2 | Miguel Alejandro |
+| HU-17 | Consultar el centro de ayuda para resolver dudas. | 2 | Alejandro Paniagua |
+| HU-18 | Recibir notificaciones sobre lanzamientos o eventos. | 2 | Alejandro Paniagua |
+| HU-19 | Crear una lista de productos deseados. | 2 | Pablo |
+| HU-22 | Crear una lista de reproducción. | 2 | Iván |
+| HU-23 | Calificar o reseñar un lanzamiento. | 2 | Daniel |
+| HU-25 | Gestionar el envío de un producto. | 2 | Iván |
+| HU-05 | Visualizar el perfil de un artista. | 3 | Daniel |
+| HU-10 | Buscar a artistas por diferentes filtros. | 3 | Pablo-Iván |
+| HU-12 | Obtener estadísticas y el rendimiento de los lanzamientos. | 3 | Iván-Alejandro Paniagua |
+| HU-15 | Personalizar el perfil de artista. | 3 | Daniel |
+| HU-20 | Visualizar el perfil de un usuario. | 3 | Miguel Alejandro |
+| HU-21 | Personalizar el perfil de usuario. | 3 | Miguel Alejandro |
+| HU-24 | Buscar usuarios por diferentes filtros. | 3 | Pablo-Alejandro Paniagua |
 
 # Estudio de viabilidad
 ## Viabilidad general
