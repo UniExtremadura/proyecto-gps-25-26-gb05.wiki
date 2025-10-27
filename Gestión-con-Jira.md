@@ -29,19 +29,41 @@ Ya dentro de este apartado nos dirigiremos a funciones, dentro veremos distinas 
 
 ## Añadir personas a nuestro espacio
 
-Ya que estamos dentro de la configuración del proyecto, se va a explicar a como invitar a personas a que se unan al proyecto. Para ello iremos a la sección de **Acceso** en el menú hamburguesa de la izquierda. Una vez allí, pincharemos sobre el botón azul de **Añadir personas** y pondremos el correo electrónico de la persona a la que querramos invitar.
+Ya que estamos dentro de la configuración del proyecto, se va a explicar a como invitar a personas a que se unan al proyecto. Para ello iremos a la sección de **Acceso** en el menú hamburguesa de la izquierda. Una vez allí, pincharemos sobre el botón azul de **Añadir personas** y pondremos el correo electrónico de la persona a la que queramos invitar.
 
 ![Añadir personas al espacio](https://imgpx.com/en/asdqvlsesv0H.png)
 
 # Añadir actividades a Jira (Sprints, tareas, subtareas)
  
+A continuación, vamos a explicar la parte más importante de Jira: la inserción de Sprints, épicas, historias de usuarios, tareas y subtareas en el apartado donde aparece el Backlog y el cronograma. Tomaremos como referencia los valores que establecimos en la aplicación ProjectLibre.
+
+Para hacer esto, primero debemos añadir los 3 Sprints necesarios para poder añadir épicas, historias de usuario, tareas y subtareas. En la pestaña del backlog, donde está el apartado del Backlog, hacemos click en "_crear Sprint_", hasta tener 3 apartados diferentes que representan los 3 Sprints diferentes que planeamos. Modificamos su nombre, duración, fecha de inicio y la meta de los Sprint.
+
+![Añadir Sprints](https://imgpx.com/en/kVxr3FEifulj.png)
+
+Después, añadimos las 4 épicas que necesitamos en la pestaña del cronograma, haciendo click en "_Crear Epic_". Aquí podemos modificar los valores de dichas épicas, como sus nombres, su duración, los responsables de dicha épicas, etc.
+
+![Añadir Épicas](https://imgpx.com/en/ThhtfJGe6OQi.png)
+
+Por otra parte, para añadir las historias de usuario y las tareas, nos metemos en la pestaña del backlog, y hacemos click en "_Crear_" y elegimos el tipo de actividad que queremos crear. Luego, modificamos sus valores, como su nombre, su duración, los responsables de dicha actividades, etc. con el panel que aparece a la derecha de la pantalla al hacer click a las actividades. Además, aquí podemos asignar dichas tareas e historias de usuario a cada épica.
+
+![Añadir Tareas e Historias de Usuario](https://imgpx.com/en/2Ff9oV5DUyPk.png)
+
+Por último, para asignar subtareas a las tareas/historias de usuario (que solamente se han planificado en el primer Sprint), abrimos el panel derecho al hacer click en una actividad, y hacemos click en el apartado _subtareas_, y hacemos click en el símbolo "+". A continuación, si se hace click al nombre de las subtareas, se abre un apartado en el cual podemos modificar sus valores, como su nombre, su duración, los responsables de dicha subtarea, etc.
+
+![Añadir Subtareas](https://imgpx.com/en/zTswH6JuT8cI.png)
+
 # División del trabajo en Jira
 
-**//TODO**
-Se debe definir qué requisitos serán introducidos por cada miembro del equipo (esto
-deberá quedar detallado en el informe).
-El responsable de cada requisito deberá introducir las tareas detalladas en la
-planificación. El nivel de detalle será diferente dependiendo de la metodología elegida.
+Cada miembro del grupo se ha encargado de rellenar los datos necesarios en Jira de una manera u otra. A continuación se detalla que ha realizado cada miembro:
 
-En nuestro caso pondremos como nos hemos dividido el trabajo, danny insertar, pablo ordenar, miguel añadir desc, ivan relaciones y ale añadir personas, y labels, etc...
-
+* Daniel Barrantes Pulido
+> Ha introducido todos los Sprints, épicas, historias de usuario y tareas en el Backlog y en el cronograma.
+* Pablo Rebanales Álvarez
+> Ha introducido las subtareas del primer Sprint y ha ordenado cada historia de usuario y tarea por Sprint.
+* Miguel Alejandro García
+> Ha añadido descripciones a cada épica, historia de usuario, tarea y subtarea.
+* Alejandro Paniagua García
+> Ha añadido las personas responsables de cada actividad, los labels de dichas actividades, la duración de cada actividad, etc.
+* Iván Ruiz López
+> Ha añadido las relaciones entre épicas, historias de usuario, tareas y subtareas.
