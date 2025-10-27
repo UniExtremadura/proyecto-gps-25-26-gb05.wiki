@@ -13,4 +13,14 @@ Jira nos proporciona un marco ágil para la gestión del flujo de trabajo (workf
 
 * Generación de informes: Estadísticas detalladas sobre el rendimiento, trabajo realizado, trabajo por realizar y velocidad del proyecto.
 
+# Creación de un espacio en Jira
+
+La creación de un espacio de proyecto en Jira es el primer paso para centralizar la gestión, la colaboración y el seguimiento de las tareas del equipo. En este espacio se importarán y organizarán las tareas del proyecto previamente estructuradas en el Project Libre.
+
+Para la crear un espacio en Jira, primero debemos ir a su página web pinchando [aquí](https://www.atlassian.com/software/jira) y registrarnos en Atlassian. Una vez registrado, crearemos un nuevo proyecto de Jira y eligiremos el desarrollo del software, en nuestro caso **Scrum**. Será un proyecto gestionado por el equipo y posteriormente nos pedirán los detalles del proyecto, nosotros hemos llamado al proyecto GB05-GPS. Tras seguir estos pasos ya habremos creado un espacio en el que trabajaremos con nuestro equipo.
+
+#Configuración del espacio creado
+
+Una vez creado el espacio, debemos configurarlo para que podamos sacar el máximo partido a Jira. Para ello, vamos a dirigirnos a los espacios creaos y a configuración del espacio.
+
 
