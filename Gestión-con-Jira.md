@@ -33,3 +33,12 @@ Ya que estamos dentro de la configuración del proyecto, se va a explicar a como
 
 ![Añadir personas al espacio](https://imgpx.com/en/asdqvlsesv0H.png)
  
+# División del trabajo en Jira
+
+**//TODO**
+Se debe definir qué requisitos serán introducidos por cada miembro del equipo (esto
+deberá quedar detallado en el informe).
+El responsable de cada requisito deberá introducir las tareas detalladas en la
+planificación. El nivel de detalle será diferente dependiendo de la metodología elegida.
+
+En nuestro caso pondremos como nos hemos dividido el trabajo, danny insertar, pablo ordenar, miguel añadir desc, ivan relaciones y ale añadir personas, y labels, etc...
