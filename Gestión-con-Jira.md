@@ -58,12 +58,12 @@ Por último, para asignar subtareas a las tareas/historias de usuario (que solam
 Cada miembro del grupo se ha encargado de rellenar los datos necesarios en Jira de una manera u otra. A continuación se detalla que ha realizado cada miembro:
 
 * Daniel Barrantes Pulido
-> Ha introducido todos los Sprints, épicas, historias de usuario y tareas en el Backlog y en el cronograma.
+> Ha introducido todos los Sprints, épicas e historias de usuario en el Backlog y en el cronograma.
 * Pablo Rebanales Álvarez
-> Ha introducido las subtareas del primer Sprint y ha ordenado cada historia de usuario y tarea por Sprint.
+> Ha introducido las subtareas del primer Sprint y ha ordenado cada historia de usuario por Sprint.
 * Miguel Alejandro García
-> Ha añadido descripciones a cada épica, historia de usuario, tarea y subtarea.
+> Ha añadido descripciones a cada épica, historia de usuario y subtarea.
 * Alejandro Paniagua García
-> Ha añadido las personas responsables de cada actividad, los labels de dichas actividades, la duración de cada actividad, etc.
+> Ha añadido las personas responsables de cada subtarea, los labels de épicas, tareas y subtareas y la duración de cada subtarea.
 * Iván Ruiz López
-> Ha añadido las relaciones entre épicas, historias de usuario, tareas y subtareas.
+> Ha añadido las relaciones entre historias de usuario.
