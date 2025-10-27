@@ -32,6 +32,8 @@ Ya dentro de este apartado nos dirigiremos a funciones, dentro veremos distinas 
 Ya que estamos dentro de la configuración del proyecto, se va a explicar a como invitar a personas a que se unan al proyecto. Para ello iremos a la sección de **Acceso** en el menú hamburguesa de la izquierda. Una vez allí, pincharemos sobre el botón azul de **Añadir personas** y pondremos el correo electrónico de la persona a la que querramos invitar.
 
 ![Añadir personas al espacio](https://imgpx.com/en/asdqvlsesv0H.png)
+
+# Añadir actividades a Jira (Sprints, tareas, subtareas)
  
 # División del trabajo en Jira
 
@@ -42,3 +44,4 @@ El responsable de cada requisito deberá introducir las tareas detalladas en la
 planificación. El nivel de detalle será diferente dependiendo de la metodología elegida.
 
 En nuestro caso pondremos como nos hemos dividido el trabajo, danny insertar, pablo ordenar, miguel añadir desc, ivan relaciones y ale añadir personas, y labels, etc...
+
