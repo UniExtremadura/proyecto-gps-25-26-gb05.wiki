@@ -19,8 +19,17 @@ La creación de un espacio de proyecto en Jira es el primer paso para centraliza
 
 Para la crear un espacio en Jira, primero debemos ir a su página web pinchando [aquí](https://www.atlassian.com/software/jira) y registrarnos en Atlassian. Una vez registrado, crearemos un nuevo proyecto de Jira y eligiremos el desarrollo del software, en nuestro caso **Scrum**. Será un proyecto gestionado por el equipo y posteriormente nos pedirán los detalles del proyecto, nosotros hemos llamado al proyecto GB05-GPS. Tras seguir estos pasos ya habremos creado un espacio en el que trabajaremos con nuestro equipo.
 
-#Configuración del espacio creado
+# Configuración del espacio creado
 
 Una vez creado el espacio, debemos configurarlo para que podamos sacar el máximo partido a Jira. Para ello, vamos a dirigirnos a los espacios creaos y a configuración del espacio.
 
+![Configuración del espacio en Jira](https://imgpx.com/en/BTQ3WV4EivHg.png)
 
+Ya dentro de este apartado nos dirigiremos a funciones, dentro veremos distinas opciones para nuestro espacio de Jira. Para nuestro proyecto hemos dejado marcadas: resumen, cronograma, backlog, lista, calendario, informes, navegador de incidencias, sprints, estimación en tiempo, código y desarrollo. El resto de opciones las hemos dejado desmarcadas.
+
+## Añadir personas a nuestro espacio
+
+Ya que estamos dentro de la configuración del proyecto, se va a explicar a como invitar a personas a que se unan al proyecto. Para ello iremos a la sección de **Acceso** en el menú hamburguesa de la izquierda. Una vez allí, pincharemos sobre el botón azul de **Añadir personas** y pondremos el correo electrónico de la persona a la que querramos invitar.
+
+![Añadir personas al espacio](https://imgpx.com/en/asdqvlsesv0H.png)
+ 
