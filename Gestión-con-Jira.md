@@ -66,7 +66,7 @@ Cada miembro del grupo se ha encargado de rellenar los datos necesarios en Jira 
 * Alejandro Paniagua García
 > Ha añadido las personas responsables de cada subtarea, los labels de épicas, tareas y subtareas y la duración de cada subtarea.
 * Iván Ruiz López
-> Ha añadido las relaciones entre historias de usuario.
+> Ha añadido las relaciones entre historias de usuario y realizado la planificación del desarrollo en el cronograma.
 
 # Informe de Jira
 Tras el duro trabajo realizado por nuestro equipo de desarrollo pasando todas las épicas, historias de usuario y subtareas del ProjectLibre a Jira. Jira nos ha devuelto un informe del flujo acumulado antes de empezar el sprint.
