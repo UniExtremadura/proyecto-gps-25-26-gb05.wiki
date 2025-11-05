@@ -221,7 +221,9 @@ Lugar de Reunión:
 
 Resumen de Reunión:
 
-Se ha investigado y debatido las posibles alternativas de tecnologías para realizar el desarrollo tanto del front-end como del back-end y se han tomado las decisiones respectivas.
+Se ha investigado y debatido las posibles alternativas de tecnologías para realizar el desarrollo tanto del front-end como del back-end y se han tomado las decisiones respectivas:
+* Front-end: React.js y Vite.
+* Back-end: Nest.js, FastAPI, MongoDB, PostgreSQL y Redis.
 
 ## Reunión del 22 de Octubre de 2025
 
