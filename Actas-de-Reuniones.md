@@ -182,6 +182,7 @@ Lugar de Reunión:
 Resumen de Reunión:
 
 Se ha comenzado con la 2ª práctica, aprendiendo a utilizar Jira, y  se ha empezado a dividir el ProjectLibre en 3 proyectos diferentes. 
+
 ## Reunión del 19 de Octubre de 2025
 
 Lista de participantes:
@@ -201,3 +202,83 @@ Lugar de Reunión:
 Resumen de Reunión:
 
 Se ha dividido el trabajo en el crear el backlog y dividirlo por sprints en el Jira y estandarizar los YAML de ASEE.
+
+## Reunión del 29 de Octubre de 2025
+
+Lista de participantes:
+* Barrantes Pulido, Daniel
+* García Sevilla, Miguel Alejandro
+* Paniagua García, Alejandro
+* Rebanales Álvarez, Pablo
+* Ruiz López, Iván
+
+Tipo de Reunión: 
+
+* Presencial
+
+Lugar de Reunión: 
+* Laboratorio de GPS
+
+Resumen de Reunión:
+
+Se ha comenzado a ver como combinar Git y Jira. Se ha inicializado el primer Sprint. Además, se ha empezado a crear las ramas y commits necesarios para el primer sprint en Github/Jira.
+
+## Reunión del 1 de Noviembre de 2025
+
+Lista de participantes:
+* Barrantes Pulido, Daniel
+* García Sevilla, Miguel Alejandro
+* Paniagua García, Alejandro
+* Rebanales Álvarez, Pablo
+* Ruiz López, Iván
+
+Tipo de Reunión: 
+
+* Telemática
+
+Lugar de Reunión: 
+* Discord
+
+Resumen de Reunión:
+
+Vistazo general del avance del equipo con las subtareas del Sprint. Se ha debatido e investigado aspectos sobre desarrollo de código con Nest.js, implementación de Supabase y configuración de la BD de MongoDB.
+
+## Reunión del 3 de Noviembre de 2025
+
+Lista de participantes:
+* Barrantes Pulido, Daniel
+* García Sevilla, Miguel Alejandro
+* Paniagua García, Alejandro
+* Rebanales Álvarez, Pablo
+* Ruiz López, Iván
+
+Tipo de Reunión: 
+
+* Presencial
+
+Lugar de Reunión: 
+* Laboratorio de ASEE
+
+Resumen de Reunión:
+
+Vistazo general del avance del equipo con las subtareas del Sprint. Se ha supervisado los cambios y modificaciones en el GitHub y Jira para cada historia de usuario. Se siguió trabajando en conjunto con algunas subtareas pendientes.
+
+## Reunión del 5 de Noviembre de 2025
+
+Lista de participantes:
+* Barrantes Pulido, Daniel
+* García Sevilla, Miguel Alejandro
+* Paniagua García, Alejandro
+* Rebanales Álvarez, Pablo
+* Ruiz López, Iván
+
+Tipo de Reunión: 
+
+* Telemática
+
+Lugar de Reunión: 
+* Discord
+
+Resumen de Reunión:
+
+Vistazo general del avance del equipo con las subtareas del Sprint. Trabajo en conjunto de algunas subtareas complejas. Cierre de algunas subtareas y vistazo a la estructura del GitHub y el Jira luego de las nuevas modificaciones.
