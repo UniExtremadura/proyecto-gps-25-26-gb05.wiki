@@ -9,7 +9,7 @@ Tras instalarla, nos pidió conectarnos a la organización UniExtremadura, para 
 
 Una vez con el acceso a la organización, ya podemos crear ramas de nuestros microservicios desde Jira. Para cada historia de usuario, se creará una nueva rama desde develop con el nombre que Jira defina.
 
-![Fase 1 Creación rama](https://imgpx.com/iI4lj1q0mhfg.png)
+![Fase 1 Creación rama](https://imgpx.com/YSWHG9RILuvX.png)
 
 ![Fase 2 Creación rama](https://imgpx.com/rH5U3UtYo9t7.png)
 
