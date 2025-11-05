@@ -203,6 +203,66 @@ Resumen de Reunión:
 
 Se ha dividido el trabajo en el crear el backlog y dividirlo por sprints en el Jira y estandarizar los YAML de ASEE.
 
+## Reunión del 20 de Octubre de 2025
+
+Lista de participantes:
+* Barrantes Pulido, Daniel
+* García Sevilla, Miguel Alejandro
+* Paniagua García, Alejandro
+* Rebanales Álvarez, Pablo
+* Ruiz López, Iván
+
+Tipo de Reunión: 
+
+* Presencial
+
+Lugar de Reunión: 
+* Laboratorio de ASEE
+
+Resumen de Reunión:
+
+Se ha investigado y debatido las posibles alternativas de tecnologías para realizar el desarrollo tanto del front-end como del back-end y se han tomado las decisiones respectivas.
+
+## Reunión del 22 de Octubre de 2025
+
+Lista de participantes:
+* Barrantes Pulido, Daniel
+* García Sevilla, Miguel Alejandro
+* Paniagua García, Alejandro
+* Rebanales Álvarez, Pablo
+* Ruiz López, Iván
+
+Tipo de Reunión: 
+
+* Presencial
+
+Lugar de Reunión: 
+* Laboratorio de GPS
+
+Resumen de Reunión:
+
+Se ha comenzado a ver el contenido de la 3ª práctica que está relacionada con el uso de Git, sus ramas, sus commits y la configuración que usaremos en el desarrollo del proyecto.
+
+## Reunión del 27 de Octubre de 2025
+
+Lista de participantes:
+* Barrantes Pulido, Daniel
+* García Sevilla, Miguel Alejandro
+* Paniagua García, Alejandro
+* Rebanales Álvarez, Pablo
+* Ruiz López, Iván
+
+Tipo de Reunión: 
+
+* Presencial
+
+Lugar de Reunión: 
+* Laboratorio de ASEE
+
+Resumen de Reunión:
+
+Se ha investigado, estudiado y conocido un poco más las tecnologías elegidas para el desarrollo tanto del front-end como del back-end y se ha definido la estructura general y metodología que seguiremos en el proyecto.
+
 ## Reunión del 29 de Octubre de 2025
 
 Lista de participantes:
