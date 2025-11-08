@@ -344,3 +344,23 @@ Lugar de Reunión:
 Resumen de Reunión:
 
 Vistazo general del avance del equipo con las subtareas del Sprint. Trabajo en conjunto de algunas subtareas complejas. Cierre de algunas subtareas y vistazo a la estructura del GitHub y el Jira luego de las nuevas modificaciones.
+
+## Reunión del 8 de Noviembre de 2025
+
+Lista de participantes:
+* Barrantes Pulido, Daniel
+* García Sevilla, Miguel Alejandro
+* Paniagua García, Alejandro
+* Rebanales Álvarez, Pablo
+* Ruiz López, Iván
+
+Tipo de Reunión: 
+
+* Telemática
+
+Lugar de Reunión: 
+* Discord
+
+Resumen de Reunión:
+
+ Revisión de las últimas tareas del primer sprint. Se ha comentado cuales van a ser los puertos para cada servicio y sus bases de datos. Además, se ha empezado a comentar todo lo realizado en el primer sprint en el Wiki de Github.
