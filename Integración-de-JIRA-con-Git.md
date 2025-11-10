@@ -1,5 +1,3 @@
-# Informes de JIRA
-
 # Configuración de la conexión con GitHub
 
 Para configurar la integración de JIRA con GitHub, lo primero que hay que hacer es instalar la aplicación  ["**GitHub for Atlassian**"](https://gb05-gps.atlassian.net/jira/marketplace/discover/app/com.github.integration.production).
