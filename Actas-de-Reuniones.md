@@ -364,3 +364,62 @@ Lugar de Reunión:
 Resumen de Reunión:
 
  Revisión de las últimas tareas del primer sprint. Se ha comentado cuales van a ser los puertos para cada servicio y sus bases de datos. Además, se ha empezado a comentar todo lo realizado en el primer sprint en el Wiki de Github.
+
+## Reunión del 10 de Noviembre de 2025
+
+Lista de participantes:
+* Barrantes Pulido, Daniel
+* García Sevilla, Miguel Alejandro
+* Paniagua García, Alejandro
+* Rebanales Álvarez, Pablo
+* Ruiz López, Iván
+
+Tipo de Reunión: 
+
+* Presencial
+
+Lugar de Reunión: 
+* Laboratorio de ASEE
+
+Resumen de Reunión:
+
+Organización del segundo split en Jira. Se ha agregado descripción a las subtareas. Se debatió cada una de las historias de usuarios y subtareas de las mismas para terminar asignando cada una a un integrante del equipo.
+
+## Reunión del 12 de Noviembre de 2025
+
+Lista de participantes:
+* Barrantes Pulido, Daniel
+* García Sevilla, Miguel Alejandro
+* Paniagua García, Alejandro
+* Rebanales Álvarez, Pablo
+* Ruiz López, Iván
+
+Tipo de Reunión: 
+
+* Presencial
+
+Lugar de Reunión: 
+* Laboratorio de GPS
+
+Resumen de Reunión:
+
+Se ha comenzado a trabajar en cada una de las subtareas de las historias de usuario del segundo split. Se ha visto como desplegar las bases de datos de prueba en contenedores de Docker y se ha comenzado a configurar un workspace de Insomnia para guardar la colección de endpoints organizada.
+
+## Reunión del 15 de Noviembre de 2025
+
+Lista de participantes:
+* Barrantes Pulido, Daniel
+* García Sevilla, Miguel Alejandro
+* Paniagua García, Alejandro
+* Rebanales Álvarez, Pablo
+* Ruiz López, Iván
+
+Tipo de Reunión: 
+
+* Telemática
+
+Lugar de Reunión: 
+* Discord
+
+Resumen de Reunión:
+Se ha visto el avance del equipo con las subtareas del segundo split. Se han tratado problemas con el despliegue de las bases de datos en Docker y autorización de llamadas en los endpoints. Se han coordinado detalles finales entre miembros del equipo con subtareas relacionadas.
