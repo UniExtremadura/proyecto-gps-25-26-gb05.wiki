@@ -426,3 +426,23 @@ Lugar de Reunión:
 Resumen de Reunión:
 
 Se llevó a cabo una revisión del progreso del equipo en el desarrollo de las subtareas del Segundo Sprint. La sesión se enfocó principalmente en el tratamiento de problemas relacionados con el despliegue de las bases de datos de prueba en contenedores Docker, así como inconvenientes con la autorización y gestión de permisos en las llamadas a los endpoints de la API. Finalmente, se procedió a la coordinación de detalles de implementación entre los miembros del equipo cuyas subtareas estaban interrelacionadas, asegurando la cohesión y la integración fluida de los componentes desarrollados.
+
+## Reunión del 17 de Noviembre de 2025
+
+Lista de participantes:
+* Barrantes Pulido, Daniel
+* García Sevilla, Miguel Alejandro
+* Paniagua García, Alejandro
+* Rebanales Álvarez, Pablo
+* Ruiz López, Iván
+
+Tipo de Reunión: 
+
+* Presencial
+
+Lugar de Reunión: 
+* Laboratorio de ASEE
+
+Resumen de Reunión:
+
+La sesión se dedicó por completo al avance en el desarrollo de las subtareas del Segundo Sprint. Se cerraron ciertas subtareas que ya estaban listas, actualizando su estado en el Jira y haciendo su integración a la rama "develop". Se trabajó en conjunto en subtareas pertenecientes a una misma Historia de Usuario y en las que era primordial la coordinación entre todos los miembros del equipo para mantener una correcta cohesión del código. Se comenzó a modificar ciertos detalles en el proyecto de Jira siguiendo las correcciones indicadas por el profesorado, entre ellas: cambio del nombre de Historias de Usuarios para que fueran iguales a las indicadas en los archivos del programa ProjectLibre, agregado de las tareas de gestión, creación de las subtareas del Tercer Sprint...
