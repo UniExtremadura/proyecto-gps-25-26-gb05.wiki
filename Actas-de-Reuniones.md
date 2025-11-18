@@ -17,6 +17,7 @@ Lugar de Reunión:
 * Laboratorio de ASEE
 
 Resumen de Reunión:
+
 Se ha realizado la presentación de las prácticas de la asignatura y se ha comenzado el trabajo. En esta primera sesión, como toma de contacto, se han empezado a discutir los diferentes componentes de la página web a realizar, así como la estructura a seguir. De forma conjunta y siguiendo las indicaciones del profesorado, se ha elegido una arquitectura de microservicios basada en cinco componentes:
 
 * Front End
@@ -82,6 +83,7 @@ Lugar de Reunión:
 * Laboratorio de ASEE
 
 Resumen de Reunión:
+
 Se han empezado a redactar los requisitos de la aplicación y a trabajar con ellos. Se han redactado, ordenado y asignado una prioridad a cada uno utilizando la técnica MoSCoW. Además, se han realizado los cálculos para observar los costes de producción y las horas-hombre de cada requisito.
 
 ## Reunión del 4 de Octubre de 2025
