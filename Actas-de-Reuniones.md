@@ -102,7 +102,7 @@ Lugar de Reunión:
 
 Resumen de Reunión:
 
-Se han terminado de concretar y redactar los requisitos restantes y repartido el trabajo de ambas asignaturas para la siguiente semana.
+Se ha alcanzado un finalizado y documentado la totalidad de los requisitos funcionales restantes del proyecto, asegurando con esto la definición formal del alcance del proyecto de cara a las siguientes fases. Tras la concreción de los requisitos, se procedió a realizar una planificación detallada y la asignación equitativa del trabajo para el sprint que inicia la próxima semana, cubriendo las tareas y entregables de las dos asignaturas implicadas.
 
 ## Reunión del 6 de Octubre de 2025
 
@@ -161,7 +161,7 @@ Lugar de Reunión:
 
 Resumen de Reunión:
 
-Se han repartido los requisitos por personas, y se ha finalizado de hacer el Wiki de Github. Además, se ha terminado de combinar todo lo de ASEE, es decir, se han combinado los YAML de cada uno en un único YAML.
+La reunión concluyó con la distribución de los requisitos funcionales entre los miembros del equipo, formalizando la asignación de responsabilidades individuales para la fase de implementación. Al mismo tiempo, se ha completado la estructuración y documentación inicial del Wiki de GitHub, el cual servirá como repositorio central de conocimiento técnico, arquitectura del sistema y guías del proyecto. De manera más específica, en cuanto a la asignatura de ASEE, se han combinado los archivos YAML individuales de cada miembro del equipo en un único y unificado archivo de configuración general. 
 
 ## Reunión del 15 de Octubre de 2025
 
@@ -181,7 +181,7 @@ Lugar de Reunión:
 
 Resumen de Reunión:
 
-Se ha comenzado con la 2ª práctica, aprendiendo a utilizar Jira, y  se ha empezado a dividir el ProjectLibre en 3 proyectos diferentes. 
+Se ha comenzado con la 2ª práctica, aprendiendo a utilizar Jira, navegando en su interfaz gráfica y haciendo pequeños ejercicios para practicar su implementación. Además, se ha comenzado a realizar la corrección del fallo en el programa de ProjectLibre, al crear los otros 2 proyectos/archivos distintos que hacían falta para dar un mayor detalle de aspectos relativos al proyecto.
 
 ## Reunión del 19 de Octubre de 2025
 
@@ -201,7 +201,7 @@ Lugar de Reunión:
 
 Resumen de Reunión:
 
-Se ha dividido el trabajo en el crear el backlog y dividirlo por sprints en el Jira y estandarizar los YAML de ASEE.
+La reunión se ha concentrado en la planificación de la metodología ágil en la herramienta de gestión de proyectos Jira, lo que incluye la creación del Product Backlog y su estructuración en Sprints definidos, estableciendo así el mapa de trabajo a seguir para las próximas iteraciones. De forma simultánea, se ha priorizado la estandarización y unificación de los archivos de configuración YAML de ASEE.
 
 ## Reunión del 20 de Octubre de 2025
 
@@ -243,7 +243,7 @@ Lugar de Reunión:
 
 Resumen de Reunión:
 
-Se ha comenzado a ver el contenido de la 3ª práctica que está relacionada con el uso de Git, sus ramas, sus commits y la configuración que usaremos en el desarrollo del proyecto.
+Se ha iniciado el estudio y la revisión del contenido de la 3ª práctica, que está directamente relacionada con la gestión avanzada de versiones del proyecto con la aplicación práctica de herramientas esenciales como Git, incluyendo el manejo de ramas, la convención de mensajes de commits y la configuración estandarizada del repositorio.
 
 ## Reunión del 27 de Octubre de 2025
 
@@ -263,7 +263,7 @@ Lugar de Reunión:
 
 Resumen de Reunión:
 
-Se ha investigado, estudiado y conocido un poco más las tecnologías elegidas para el desarrollo tanto del front-end como del back-end y se ha definido la estructura general y metodología que seguiremos en el proyecto.
+Esta reunión se ha dedicado a investigar, estudiar y conocer un poco más las tecnologías elegidas para el desarrollo tanto del front-end (React.JS, Vite, DaisyUI, ...) como del back-end (NestJS, FastAPI, MongoDB, ...) y se ha definido la estructura general que tendrá el proyecto y la metodología que seguiremos en el desarrollo del mismo.
 
 ## Reunión del 29 de Octubre de 2025
 
@@ -283,7 +283,7 @@ Lugar de Reunión:
 
 Resumen de Reunión:
 
-Se ha comenzado a ver como combinar Git y Jira. Se ha inicializado el primer Sprint. Además, se ha empezado a crear las ramas y commits necesarios para el primer sprint en Github/Jira.
+Se ha comenzado la exploración y configuración de la integración entre Git y Jira, buscando establecer un flujo de trabajo optimizado que vincule directamente el desarrollo del código fuente con las tareas de gestión de proyectos. Formalmente, se ha dado comienzo al Primer Sprint, marcando el inicio oficial de la fase de implementación. En línea con esta planificación, el equipo ha comenzado la creación de las ramas y la generación de los commits iniciales dentro del repositorio de GitHub, asegurando que cada cambio esté correctamente asociado y referenciado a las Historias de Usuario o tareas correspondientes dentro del tablero de Jira.
 
 ## Reunión del 1 de Noviembre de 2025
 
@@ -303,7 +303,7 @@ Lugar de Reunión:
 
 Resumen de Reunión:
 
-Vistazo general del avance del equipo con las subtareas del Sprint. Se ha debatido e investigado aspectos sobre desarrollo de código con Nest.js, implementación de Supabase y configuración de la BD de MongoDB.
+Se llevó a cabo un vistazo general al avance del equipo en relación con las subtareas definidas dentro del Sprint actual, confirmando el progreso en las actividades de desarrollo asignadas. La reunión se centró en un debate técnico y la investigación preliminar sobre varios componentes tecnológicos claves para el proyecto. Específicamente, se abordaron aspectos fundamentales del desarrollo de código utilizando el framework NestJS, se investigaron las mejores prácticas para la implementación y uso de la plataforma Supabase y, finalmente, se revisaron los detalles de configuración de la base de datos no relacional MongoDB.
 
 ## Reunión del 3 de Noviembre de 2025
 
@@ -323,7 +323,7 @@ Lugar de Reunión:
 
 Resumen de Reunión:
 
-Vistazo general del avance del equipo con las subtareas del Sprint. Se ha supervisado los cambios y modificaciones en el GitHub y Jira para cada historia de usuario. Se siguió trabajando en conjunto con algunas subtareas pendientes.
+Se realizó una revisión general del avance del equipo en el desarrollo de las subtareas asignadas dentro del Sprint en curso, verificando el estado de cumplimiento respecto a los objetivos planificados. Un punto clave que se llevó a cabo en la reunión fue la supervisión detallada de los cambios y modificaciones registradas tanto en el repositorio de GitHub como en la herramienta de gestión Jira. Este proceso aseguró la trazabilidad y la correcta vinculación de cada commit de código con la Historia de Usuario correspondiente, garantizando la integridad de la información del proyecto. Finalmente, se procedió a un trabajo conjunto y colaborativo enfocado en desatascar y avanzar en aquellas subtareas que se identificaron como pendientes.
 
 ## Reunión del 5 de Noviembre de 2025
 
@@ -343,7 +343,7 @@ Lugar de Reunión:
 
 Resumen de Reunión:
 
-Vistazo general del avance del equipo con las subtareas del Sprint. Trabajo en conjunto de algunas subtareas complejas. Cierre de algunas subtareas y vistazo a la estructura del GitHub y el Jira luego de las nuevas modificaciones.
+Se llevó a cabo una revisión general del progreso del equipo en la ejecución de las subtareas correspondientes al Sprint en curso, con el objetivo de evaluar el avance y detectar posibles bloqueos. Una parte fundamental de la sesión consistió en el trabajo colaborativo y conjunto para resolver aquellas subtareas que presentaban mayor complejidad técnica, asegurando que todo el equipo entendiera los detalles críticos y que el desarrollo pudiera avanzar. La reunión concluyó con el cierre formal de varias subtareas completadas y una inspección de la estructura actualizada en GitHub y Jira tras las recientes modificaciones.
 
 ## Reunión del 8 de Noviembre de 2025
 
@@ -363,7 +363,7 @@ Lugar de Reunión:
 
 Resumen de Reunión:
 
- Revisión de las últimas tareas del primer sprint. Se ha comentado cuales van a ser los puertos para cada servicio y sus bases de datos. Además, se ha empezado a comentar todo lo realizado en el primer sprint en el Wiki de Github.
+La reunión se centró en la revisión final y el seguimiento de las tareas pendientes que marcan la culminación del Primer Sprint del proyecto. Con el objetivo de avanzar hacia la integración y el despliegue, se procedió a definir y documentar los puertos específicos que serán utilizados por cada uno de los microservicios del sistema, así como los puertos asociados a sus respectivas bases de datos, con el fin de evitar conflictos en el entorno de ejecución. Además, se ha volcado toda la información importante del Primer Sprint a la Wiki de GitHub para mantener la fuente de conocimiento y documentación del proyecto actualizada.
 
 ## Reunión del 10 de Noviembre de 2025
 
@@ -383,7 +383,7 @@ Lugar de Reunión:
 
 Resumen de Reunión:
 
-Organización del segundo split en Jira. Se ha agregado descripción a las subtareas. Se debatió cada una de las historias de usuarios y subtareas de las mismas para terminar asignando cada una a un integrante del equipo.
+La sesión se dedicó por completo a la organización del Segundo Sprint dentro de la herramienta de gestión Jira. Se procedió a crear la documentación de las subtareas del nuevo Sprint, añadiendo las correspondientes descripciones. La reunión finalizó con el debate y la revisión de cada Historia de Usuario y sus subtareas asociadas, y la asignación formal de responsabilidades, distribuyendo cada subtarea a un integrante del equipo.
 
 ## Reunión del 12 de Noviembre de 2025
 
@@ -403,7 +403,7 @@ Lugar de Reunión:
 
 Resumen de Reunión:
 
-Se ha comenzado a trabajar en cada una de las subtareas de las historias de usuario del segundo split. Se ha visto como desplegar las bases de datos de prueba en contenedores de Docker y se ha comenzado a configurar un workspace de Insomnia para guardar la colección de endpoints organizada.
+El equipo ha iniciado el desarrollo de las subtareas del Segundo Sprint. Paralelamente al desarrollo, se ha realizado una investigación y configuración para el despliegue de las bases de datos de prueba utilizando contenedores de Docker, proporcionando un entorno de pruebas aislado. Adicionalmente, se ha comenzado la configuración de un workspace centralizado en Insomnia, con el fin de organizar y almacenar la colección de endpoints de la API.
 
 ## Reunión del 15 de Noviembre de 2025
 
@@ -422,4 +422,5 @@ Lugar de Reunión:
 * Discord
 
 Resumen de Reunión:
-Se ha visto el avance del equipo con las subtareas del segundo split. Se han tratado problemas con el despliegue de las bases de datos en Docker y autorización de llamadas en los endpoints. Se han coordinado detalles finales entre miembros del equipo con subtareas relacionadas.
+
+Se llevó a cabo una revisión del progreso del equipo en el desarrollo de las subtareas del Segundo Sprint. La sesión se enfocó principalmente en el tratamiento de problemas relacionados con el despliegue de las bases de datos de prueba en contenedores Docker, así como inconvenientes con la autorización y gestión de permisos en las llamadas a los endpoints de la API. Finalmente, se procedió a la coordinación de detalles de implementación entre los miembros del equipo cuyas subtareas estaban interrelacionadas, asegurando la cohesión y la integración fluida de los componentes desarrollados.
