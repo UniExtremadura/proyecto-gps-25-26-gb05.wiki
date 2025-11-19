@@ -112,9 +112,14 @@ Esto también se ve reflejado en la tabla que acompaña a la gráfica anterior:
 
 ### Informe del trabajo pendiente
 
-Este informe es opuesto al informe presentado anteriormente, sin embargo, comparte tanto los **campos de estimación** como algunas de sus variables, aunque interpretadas de formas opuestas. Esta vez, la línea roja marca el trabajo restante por realizar, por lo que está irá decreciendo conforme la línea verde del anterior informe va avanzando. La línea gris sigue marcando una estimación de cómo debe decrecer la línea roja mencionada anteriormente.
+Este informe es opuesto al informe presentado anteriormente, sin embargo, comparte tanto los **campos de estimación** como algunas de sus variables, aunque interpretadas de formas opuestas. Esta vez, la línea roja marca las horas de trabajo restante por realizar, por lo que está irá decreciendo conforme la línea verde del anterior informe va avanzando. La línea gris sigue marcando una estimación de cómo debe decrecer la línea roja mencionada anteriormente.
 
 Debido al mismo error mencionado anteriormente, las gráficas para los campos de estimación del tiempo y los puntos de historia son planas y no refleja los datos reales del sprint.
 
+<img width="1212" height="707" alt="Informe del trabajo pendiente: Tiempo (gráfica)" src="https://github.com/user-attachments/assets/3420d5ff-9dd0-4952-8c02-407b3c43649b" />
+
+En este caso, la tabla muestra las tareas completadas durante el sprint, aunque, una vez más, no reflejan el tiempo invertido en cada una de ellas:
+
+<img width="1226" height="485" alt="Informe del trabajo pendiente: Tiempo (gráfica)" src="https://github.com/user-attachments/assets/4765f093-fc0a-4fd8-b18e-edc8506a79aa" />
 
 
