@@ -72,3 +72,49 @@ Cada miembro del grupo se ha encargado de rellenar los datos necesarios en Jira 
 Tras el duro trabajo realizado por nuestro equipo de desarrollo pasando todas las épicas, historias de usuario y subtareas del ProjectLibre a Jira. Jira nos ha devuelto un informe del flujo acumulado antes de empezar el sprint.
 
 ![Informe generado por Jira](https://imgpx.com/en/mXY1y2asq7no.png)
+
+## Informes Primer Sprint
+
+Tras finalizar el primer sprint, Jira recabó la información del trabajo realizado a lo largo del sprint. Esta información se muestra en forma de distintos informes que indican el flujo de trabajo que se ha seguido, el trabajo completado, tiempo empleado... En esta sección se presentan los informes del primer sprint junto con la interpretación de los mismos.
+
+### Informe de trabajo realizado
+El **informe de trabajo realizado** tiene tres campos de estimación distintos que reflejan distintos aspectos del trabajo que se ha realizado en este sprint: **Tiempo**, **recuento de actividades** y **puntos de historia**. Estos informes presentan siempre tres variables en su gráfico: Trabajo completado, que refleja las horas empleadas en el sprint, directriz, que marca la evolución ideal que debería tener la variable del trabajo realizado, y el alcance de trabajo, que marca las actividades a realizar en el sprint.
+
+Debido a un error en la configuración, los tiempos de completado de las **historias de usuario** realizadas no se ven reflejados de manera correcta en el sprint, pues, aunque todos los tiempos de las subtareas están registrados, estos no se han trasladado a las historias o a las épicas correspondientes, registrando un total de 0 horas de trabajo realizado o de trabajo a realizar:
+
+<img width="1665" height="850" alt="Informe de trabajo completado: tiempo(gráfica)" src="https://github.com/user-attachments/assets/63ed038d-c213-412c-9419-d26e2d879d97" />
+
+Lo mismo ocurre con la tabla correspondiente a la gráfica mostrada:
+
+<img width="1629" height="760" alt="Informe de trabajo completado: tiempo(tabla)" src="https://github.com/user-attachments/assets/75a6039d-8751-4fde-a789-78f8a673032c" />
+
+
+Esto mismo ocurre con los puntos de actividad, dando lugar a otra gráfica plana:
+
+<img width="1668" height="810" alt="Informe de trabajo completado: puntos de actividad(gráfica)" src="https://github.com/user-attachments/assets/b5a8feda-248e-46b7-afd2-46a769b5b844" />
+
+Junto a su correspondiente tabla:
+
+<img width="1629" height="750" alt="Informe de trabajo completado: puntos de actividad(tabla)" src="https://github.com/user-attachments/assets/cc3b4e99-6615-47a6-b5d4-40d18eace669" />
+
+Sin embargo, como el campo de estimación de Recuento de Actividades no depende del tiempo registrado, esta gráfica se muestra de forma correcta, pudiendo interpretarla. La línea roja marca el número de actividades necesarias para completar el sprint, mientras que la línea verde marca las actividades ya completadas a lo largo de la duración del sprint. La línea gris muestra una guía de cómo debería ser el crecimiento de la línea verde hasta alcanzar a la roja:
+
+<img width="1664" height="784" alt="Informe de trabajo completado: recuento de actividades(gráfica)" src="https://github.com/user-attachments/assets/970e2125-1600-45fd-8975-36d9003457a3" />
+
+Vemos que el incremento de la línea verde se encuentra por debajo de la línea gris en todo momento, con un crecimiento puntual frente al crecimiento lineal de esta. La diferencia de crecimientos es lógica debido a que este informe no tiene en cuenta el tiempo tardado en completar cada actividad, sino simplemente si estas han sido o no completadas, lo que imposibilita un crecimiento lineal.
+
+Esto no significa que el crecimiento de la línea verde sea idóneo, pues tiene planos y picos dispares que reflejan periodos de trabajo más o menos óptimos. Aún así, todo el trabajo quedó completado, lo que indica un final exitoso para el sprint.
+
+Esto también se ve reflejado en la tabla que acompaña a la gráfica anterior:
+
+<img width="1639" height="759" alt="Informe de trabajo realizado: recuentos de actividades(tabla)" src="https://github.com/user-attachments/assets/766dcb54-0a2d-4fa5-87c9-51b860cf11b4" />
+
+
+### Informe del trabajo pendiente
+
+Este informe es opuesto al informe presentado anteriormente, sin embargo, comparte tanto los **campos de estimación** como algunas de sus variables, aunque interpretadas de formas opuestas. Esta vez, la línea roja marca el trabajo restante por realizar, por lo que está irá decreciendo conforme la línea verde del anterior informe va avanzando. La línea gris sigue marcando una estimación de cómo debe decrecer la línea roja mencionada anteriormente.
+
+Debido al mismo error mencionado anteriormente, las gráficas para los campos de estimación del tiempo y los puntos de historia son planas y no refleja los datos reales del sprint.
+
+
+
