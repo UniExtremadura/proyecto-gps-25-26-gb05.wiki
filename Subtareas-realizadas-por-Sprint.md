@@ -49,22 +49,22 @@ En este sprint se han realizado las siguientes historias de usuario:
 * Poner a la venta merchandising
 > **SUBTAREAS**: Desarrollar el endpoint de crear producto de merchandising, generar vista previa del producto de forma diferida (BullMQ), desarrollar la vista de crear producto de merchandising, desarrollar la vista de visualizar producto de merchandising y desarrollar operaciones CRUD sobre producto de merchandising.
 
-> Realizado por _.
+> Realizado por Ivan y Daniel.
 
 * Comprar un producto
 > **SUBTAREAS**: Desarrollar lógica del carrito de la compra (React Hook) en el frontend, integración con Stripe Checkout, desarrollar endpoint de crear pedido, desarrollar webhook para eventos de Stripe, desarrollar vista de carrito de la compra, desarrollar vista de checkout, desarrollar vista de pedidos de usuario, desarrollar vista de pedido pagado con éxito y desarrollar vista de error en el checkout.
 
-> Realizado por _.
+> Realizado por Iván, Alejandro y Pablo.
 
 * Reproducir lanzamientos en soporte digital
 > **SUBTAREAS**: Implementar la creación en diferido de vista previa de canciones (BullMQ), desarrollar endpoint de obtener el fichero de una canción, desarrollar endpoint de descargar fichero de una canción en diferentes formatos según calidad, implementar la creación en diferido de distintas calidades para una canción, desarrollar reproductor de música integrado y desarrollar vista de librería de usuario (digital).
 
-> Realizado por _.
+> Realizado por Iván, Daniel y Alejandro.
 
 * Eliminar un producto
 > **SUBTAREAS**: Desarrollar botón de eliminar producto (para canción, álbum o merchandising), desarrollar endpoint de eliminar canción, desarrollar endpoint de eliminar álbum y desarrollar endpoint de eliminar producto de merchandising.
 
-> Realizado por _.
+> Realizado por Daniel.
 
 * Recibir notificaciones sobre lanzamientos o eventos
 > **SUBTAREAS**: Crear vista de notificaciones (campanita), crear lógica para enviar notificaciones de lanzamientos o eventos de artistas seguidos, crear endpoint de consultar notificaciones y crear endpoint de eliminar notificación.
@@ -74,27 +74,27 @@ En este sprint se han realizado las siguientes historias de usuario:
 * Gestionar el envío de un producto
 > **SUBTAREAS**: Crear endpoint para modificar estado de envío de un producto y crear vista de administrador para establecer el estado de envío de un producto.
 
-> Realizado por _.
+> Realizado por Alejandro.
 
 * Crear una lista de productos deseados
 > **SUBTAREAS**: Crear endpoint para modificar estado de envío de un producto y crear vista de administrador para establecer el estado de envío de un producto.
 
-> Realizado por _.
+> Realizado por Pablo.
 
 * Crear una lista de reproducción
 > **SUBTAREAS**: Desarrollar operaciones CRUD sobre listas de reproducción, desarrollar endpoints CRUD sobre listas de reproducción, desarrollar vista de crear lista de reproducción, desarrollar vista de actualizar lista de reproducción, desarrollar vista de visualizar lista de reproducción y añadir apartado listas de reproducción a la vista de librería digital del usuario.
 
-> Realizado por _.
+> Realizado por Alejandro y Pablo.
 
 * Calificar o reseñar un lanzamiento
 > **SUBTAREAS**: Desarrollar esquema en la base de datos para reseñas, desarrollar operaciones CRUD sobre reseñas, desarrollar endpoints CRUD sobre reseñas, desarrollar vista de visualizar reseñas de producto, integrada en visualizar información de producto y desarrollar vista de crear o actualizar reseña de producto.
 
-> Realizado por _.
+> Realizado por Miguel.
 
 * Consultar el centro de ayuda para resolver dudas
 > **SUBTAREAS**: Desarrollar esquema en la base de datos para artículos de ayuda categorizados, desarrollar operaciones CRUD sobre artículos de ayuda, desarrollar endpoints CRUD sobre artículos de ayuda, desarrollar vista de centro de ayuda con búsqueda y desarrollar vista de artículo de ayuda.
 
-> Realizado por _.
+> Realizado por Miguel.
 
 # 3º Sprint
 
