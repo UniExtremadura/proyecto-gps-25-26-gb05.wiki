@@ -122,4 +122,29 @@ En este caso, la tabla muestra las tareas completadas durante el sprint, aunque,
 
 <img width="1226" height="485" alt="Informe del trabajo pendiente: Tiempo (gráfica)" src="https://github.com/user-attachments/assets/4765f093-fc0a-4fd8-b18e-edc8506a79aa" />
 
+Y esto mismo ocurre con el campo de estimación de puntos de historia, tanto en su gráfica como en su tabla:
+
+<img width="1600" height="795" alt="Informe de trabajo pendiente: Puntos de historia (gráfica)" src="https://github.com/user-attachments/assets/6161a8e6-d11e-4b82-b083-0e5c926e4f94" />
+
+<img width="1588" height="553" alt="Informe de trabajo pendiente: Puntos de historia (tabla)" src="https://github.com/user-attachments/assets/6607fada-8e90-4fd5-803c-42be05b4d820" />
+
+Una vez más, como el campo "Recuento de actividades" no es dependiente del tiempo registrado, sus resultados en el informe se muestran de forma correcta, correspondiendo a los del informe anterior. La gráfica desciende acorde al ascenso de la línea verde del informe de trabajo realizado.
+
+<img width="1599" height="803" alt="Informe de trabajo pendiente: Recuento de actividades (gráfica)" src="https://github.com/user-attachments/assets/33c4438d-e195-442a-8292-7005341517f0" />
+
+Y aunque se han terminado las tareas más allá de la fecha prevista, según muestra la tabla, ninguna tarea ha sido finalizada fuera de sprint:
+
+<img width="1594" height="568" alt="Informe de trabajo pendiente: Recuento de actividades (tabla)" src="https://github.com/user-attachments/assets/cfd0aa68-30bd-4f7c-b14d-6942b8910a07" />
+
+
+### Informe de velocidad
+
+El informe de velocidad hace la media de las estimaciones totales completadas en los sprints correspondientes, teniendo en cuenta cuándo se inició el sprint y, en verde, las estimaciones totales al finalizarlo.
+
+Una vez más, debido al error de registro de tiempo, la velocidad no se ha calculado de forma correcta y el informe muestra un resultado plano, con un total confirmado y completado de 0 minutos:
+
+<img width="1583" height="700" alt="Informe de velocidad" src="https://github.com/user-attachments/assets/bca241a5-b7be-4b56-a3d2-93d5f83b0162" />
+
+
+
 
