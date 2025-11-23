@@ -148,7 +148,7 @@ Una vez más, debido al error de registro de tiempo, la velocidad no se ha calcu
 
 En el **Informe de Tiempo estimado** encontramos lo siguiente:
 
-<img width="1656" height="819" alt="image" src="https://github.com/user-attachments/assets/2df8b74a-688c-487e-aeae-2cc23a9b340e" />
+<img width="1656" height="700" alt="image" src="https://github.com/user-attachments/assets/2df8b74a-688c-487e-aeae-2cc23a9b340e" />
 
 En la gráfica vemos que el equipo no tuvo un avance uniforme cercano a la _directriz_, sino que tuvo un comienzo lento y luego tuvo un gran avance a partir de cerca de la mitad del Sprint aproximadamente.
 
