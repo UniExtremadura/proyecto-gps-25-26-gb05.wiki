@@ -198,8 +198,6 @@ En el **Informe de Recuento de actividades** encontramos lo siguiente:
 
 La gráfica se corresponde con lo comentado para el **Informe de Tiempo estimado** donde el equipo no tuvo un avance uniforme al completar actividades sino que tuvo un inicio más lento al ideal pero cerca de la mitad del Sprint tuvo un gran avance generando líneas parecidas a las verticales.
 
-<img width="1594" height="500" alt="Informe de trabajo pendiente: Recuento de actividades (tabla)" src="https://github.com/user-attachments/assets/cfd0aa68-30bd-4f7c-b14d-6942b8910a07" />
-
 Además en el informe también podemos ver, al igual que con el **Informe de Tiempo estimado**, dos tablas con las **Historias de usuario** incompletas y completadas durante el Sprint evidenciando que el equipo realizó por completo el trabajo estimado para el Sprint:
 
 <img width="1701" height="500" alt="image" src="https://github.com/user-attachments/assets/0fd91e71-9f6c-484a-80ad-7e7e41eb4466" />
