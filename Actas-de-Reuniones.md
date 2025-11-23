@@ -446,3 +446,43 @@ Lugar de Reunión:
 Resumen de Reunión:
 
 La sesión se dedicó por completo al avance en el desarrollo de las subtareas del Segundo Sprint. Se cerraron ciertas subtareas que ya estaban listas, actualizando su estado en el Jira y haciendo su integración a la rama "develop". Se trabajó en conjunto en subtareas pertenecientes a una misma Historia de Usuario y en las que era primordial la coordinación entre todos los miembros del equipo para mantener una correcta cohesión del código. Se comenzó a modificar ciertos detalles en el proyecto de Jira siguiendo las correcciones indicadas por el profesorado, entre ellas: cambio del nombre de Historias de Usuarios para que fueran iguales a las indicadas en los archivos del programa ProjectLibre, agregado de las tareas de gestión, creación de las subtareas del Tercer Sprint...
+
+## Reunión del 19 de Noviembre de 2025
+
+Lista de participantes:
+* Barrantes Pulido, Daniel
+* García Sevilla, Miguel Alejandro
+* Paniagua García, Alejandro
+* Rebanales Álvarez, Pablo
+* Ruiz López, Iván
+
+Tipo de Reunión: 
+
+* Presencial
+
+Lugar de Reunión: 
+* Laboratorio de GPS
+
+Resumen de Reunión:
+
+Se ha seguido trabajando en las historias de usuarios y sus correspondientes subtareas del Segundo Sprint que no se han cerrado aún. Se ha reajustado dando un mejor formato a las actas de las reuniones del equipo registrada en esta Wiki. Se ha comenzado a redactar y formular el informe del trabajo hecho durante el Primer Sprint, agregando las gráficas e informes generados por la herramienta Jira.
+
+## Reunión del 23 de Noviembre de 2025
+
+Lista de participantes:
+* Barrantes Pulido, Daniel
+* García Sevilla, Miguel Alejandro
+* Paniagua García, Alejandro
+* Rebanales Álvarez, Pablo
+* Ruiz López, Iván
+
+Tipo de Reunión: 
+
+* Telemática
+
+Lugar de Reunión: 
+* Discord
+
+Resumen de Reunión:
+
+Se ha dado cierre formal al Segundo Sprint del proyecto, comentando detalles y conflictos obtenidos durante el desarrollo y algunos aspectos a tener en cuenta para el siguiente y último Sprint. Se han creado las subtareas correspondientes al Tercer Sprint, agregando además las descripciones detalladas de cada una de ellas para que el equipo entienda mejor lo que le corresponde hacer a cada uno. Finalmente, se han asignado/distribuido cada una de las subtareas entre los integrantes del equipo y se ha dado comienzo formal al Tercer y Último Sprint del proyecto.
