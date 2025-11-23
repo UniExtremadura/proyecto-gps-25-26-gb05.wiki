@@ -263,6 +263,7 @@ El informe de velocidad de este sprint muestra lo siguiente:
 
 Al contrario que el sprint anterior, el equipo ha logrado cumplir todos los objetivos sin necesidad de tener que ampliar la duración del sprint, indicando así un aumento de rendimiento y eficiencia de trabajo.
 
+# Conclusiones
 
-
+A lo largo de los tres sprints, los informes de Jira han proporcionado una visión clara del rendimiento del equipo, lo que nos ha ayudado a ir mejorando ese aspecto de la organización del proyecto a desarrollar. Aún con el error del registro de tiempo del primer sprint, Jira ha demostrado ser una herramienta muy útil para gestión de proyectos software, especialmente gracias a su integración con control de versiones (GitHub). Además, usar el flujo de trabajo GitFlow también nos ha ayudado a seguir una metodología clara a la hora de integrar las funcionalidades correspondientes a las historias de usuario.
 
