@@ -86,11 +86,11 @@ Debido a un error en la configuración, los tiempos de completado de las **histo
 
 Lo mismo ocurre con la tabla correspondiente a la gráfica mostrada:
 
-<img width="1629" height="760" alt="Informe de trabajo completado: tiempo(tabla)" src="https://github.com/user-attachments/assets/75a6039d-8751-4fde-a789-78f8a673032c" />
+<img width="1629" height="500" alt="Informe de trabajo completado: tiempo(tabla)" src="https://github.com/user-attachments/assets/75a6039d-8751-4fde-a789-78f8a673032c" />
 
 Esto mismo ocurre con los puntos de actividad, dando lugar a otra gráfica plana:
 
-<img width="1668" height="810" alt="Informe de trabajo completado: puntos de actividad(gráfica)" src="https://github.com/user-attachments/assets/b5a8feda-248e-46b7-afd2-46a769b5b844" />
+<img width="1668" height="500" alt="Informe de trabajo completado: puntos de actividad(gráfica)" src="https://github.com/user-attachments/assets/b5a8feda-248e-46b7-afd2-46a769b5b844" />
 
 Junto a su correspondiente tabla:
 
