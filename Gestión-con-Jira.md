@@ -94,11 +94,11 @@ Esto mismo ocurre con los puntos de actividad, dando lugar a otra gráfica plana
 
 Junto a su correspondiente tabla:
 
-<img width="1629" height="750" alt="Informe de trabajo completado: puntos de actividad(tabla)" src="https://github.com/user-attachments/assets/cc3b4e99-6615-47a6-b5d4-40d18eace669" />
+<img width="1629" height="500" alt="Informe de trabajo completado: puntos de actividad(tabla)" src="https://github.com/user-attachments/assets/cc3b4e99-6615-47a6-b5d4-40d18eace669" />
 
 Sin embargo, como el campo de estimación de Recuento de Actividades no depende del tiempo registrado, esta gráfica se muestra de forma correcta, pudiendo interpretarla. La línea roja marca el número de actividades necesarias para completar el sprint, mientras que la línea verde marca las actividades ya completadas a lo largo de la duración del sprint. La línea gris muestra una guía de cómo debería ser el crecimiento de la línea verde hasta alcanzar a la roja:
 
-<img width="1664" height="784" alt="Informe de trabajo completado: recuento de actividades(gráfica)" src="https://github.com/user-attachments/assets/970e2125-1600-45fd-8975-36d9003457a3" />
+<img width="1664" height="500" alt="Informe de trabajo completado: recuento de actividades(gráfica)" src="https://github.com/user-attachments/assets/970e2125-1600-45fd-8975-36d9003457a3" />
 
 Vemos que el incremento de la línea verde se encuentra por debajo de la línea gris en todo momento, con un crecimiento puntual frente al crecimiento lineal de esta. La diferencia de crecimientos es lógica debido a que este informe no tiene en cuenta el tiempo tardado en completar cada actividad, sino simplemente si estas han sido o no completadas, lo que imposibilita un crecimiento lineal.
 
@@ -106,7 +106,7 @@ Esto no significa que el crecimiento de la línea verde sea idóneo, pues tiene 
 
 Esto también se ve reflejado en la tabla que acompaña a la gráfica anterior:
 
-<img width="1639" height="759" alt="Informe de trabajo realizado: recuentos de actividades(tabla)" src="https://github.com/user-attachments/assets/766dcb54-0a2d-4fa5-87c9-51b860cf11b4" />
+<img width="1639" height="500" alt="Informe de trabajo realizado: recuentos de actividades(tabla)" src="https://github.com/user-attachments/assets/766dcb54-0a2d-4fa5-87c9-51b860cf11b4" />
 
 ### Informe del trabajo pendiente
 
@@ -114,25 +114,25 @@ Este informe es opuesto al informe presentado anteriormente, sin embargo, compar
 
 Debido al mismo error mencionado anteriormente, las gráficas para los campos de estimación del tiempo y los puntos de historia son planas y no refleja los datos reales del sprint.
 
-<img width="1212" height="707" alt="Informe del trabajo pendiente: Tiempo (gráfica)" src="https://github.com/user-attachments/assets/3420d5ff-9dd0-4952-8c02-407b3c43649b" />
+<img width="1212" height="500" alt="Informe del trabajo pendiente: Tiempo (gráfica)" src="https://github.com/user-attachments/assets/3420d5ff-9dd0-4952-8c02-407b3c43649b" />
 
 En este caso, la tabla muestra las tareas completadas durante el sprint, aunque, una vez más, no reflejan el tiempo invertido en cada una de ellas:
 
-<img width="1226" height="485" alt="Informe del trabajo pendiente: Tiempo (gráfica)" src="https://github.com/user-attachments/assets/4765f093-fc0a-4fd8-b18e-edc8506a79aa" />
+<img width="1226" height="350" alt="Informe del trabajo pendiente: Tiempo (gráfica)" src="https://github.com/user-attachments/assets/4765f093-fc0a-4fd8-b18e-edc8506a79aa" />
 
 Y esto mismo ocurre con el campo de estimación de puntos de historia, tanto en su gráfica como en su tabla:
 
-<img width="1600" height="795" alt="Informe de trabajo pendiente: Puntos de historia (gráfica)" src="https://github.com/user-attachments/assets/6161a8e6-d11e-4b82-b083-0e5c926e4f94" />
+<img width="1600" height="500" alt="Informe de trabajo pendiente: Puntos de historia (gráfica)" src="https://github.com/user-attachments/assets/6161a8e6-d11e-4b82-b083-0e5c926e4f94" />
 
-<img width="1588" height="553" alt="Informe de trabajo pendiente: Puntos de historia (tabla)" src="https://github.com/user-attachments/assets/6607fada-8e90-4fd5-803c-42be05b4d820" />
+<img width="1588" height="350" alt="Informe de trabajo pendiente: Puntos de historia (tabla)" src="https://github.com/user-attachments/assets/6607fada-8e90-4fd5-803c-42be05b4d820" />
 
 Una vez más, como el campo "Recuento de actividades" no es dependiente del tiempo registrado, sus resultados en el informe se muestran de forma correcta, correspondiendo a los del informe anterior. La gráfica desciende acorde al ascenso de la línea verde del informe de trabajo realizado.
 
-<img width="1599" height="803" alt="Informe de trabajo pendiente: Recuento de actividades (gráfica)" src="https://github.com/user-attachments/assets/33c4438d-e195-442a-8292-7005341517f0" />
+<img width="1599" height="500" alt="Informe de trabajo pendiente: Recuento de actividades (gráfica)" src="https://github.com/user-attachments/assets/33c4438d-e195-442a-8292-7005341517f0" />
 
 Y aunque se han terminado las tareas más allá de la fecha prevista, según muestra la tabla, ninguna tarea ha sido finalizada fuera de sprint:
 
-<img width="1594" height="568" alt="Informe de trabajo pendiente: Recuento de actividades (tabla)" src="https://github.com/user-attachments/assets/cfd0aa68-30bd-4f7c-b14d-6942b8910a07" />
+<img width="1594" height="350" alt="Informe de trabajo pendiente: Recuento de actividades (tabla)" src="https://github.com/user-attachments/assets/cfd0aa68-30bd-4f7c-b14d-6942b8910a07" />
 
 ### Informe de velocidad
 
@@ -140,7 +140,7 @@ El informe de velocidad hace la media de las estimaciones totales completadas en
 
 Una vez más, debido al error de registro de tiempo, la velocidad no se ha calculado de forma correcta y el informe muestra un resultado plano, con un total confirmado y completado de 0 minutos:
 
-<img width="1583" height="700" alt="Informe de velocidad" src="https://github.com/user-attachments/assets/bca241a5-b7be-4b56-a3d2-93d5f83b0162" />
+<img width="1583" height="500" alt="Informe de velocidad" src="https://github.com/user-attachments/assets/bca241a5-b7be-4b56-a3d2-93d5f83b0162" />
 
 ## Informes Segundo Sprint
 
