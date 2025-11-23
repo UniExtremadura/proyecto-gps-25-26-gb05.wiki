@@ -243,6 +243,26 @@ Es por ello que la gráfica que muestra este informe es muy similar a la del ant
 
 <img width="1621" height="500" alt="Informe de trabajo pendiente: Tiempo (gráfica)" src="https://github.com/user-attachments/assets/3effdf38-1a15-493d-b2be-38557ec90698" />
 
+Y la tabla refleja acordemente esta información:
+
+<img width="1623" height="500" alt="Informe de trabajo pendiente: Tiempo (tabla)" src="https://github.com/user-attachments/assets/54acca7f-ea92-4c16-8010-0c3afc69b02e" />
+
+El campo **recuento de actividades** concuerda con todo lo mencionado anteriormente:
+
+<img width="1634" height="500" alt="Informe de trabajo pendiente: Recuento de Actividades (gráfica)" src="https://github.com/user-attachments/assets/abbaf95e-3f6c-4520-8155-7ae3e20ba96a" />
+
+<img width="1633" height="500" alt="Informe de trabajo pendiente: Recuento de Actividades (tabla)" src="https://github.com/user-attachments/assets/395c2a87-a2b6-466e-961e-6a7dd1f670e9" />
+
+Una vez más, la información mostrada por el campo **puntos de historia** no es relevante para este informe y no se ha incluido
+
+### Informe de velocidad
+
+El informe de velocidad de este sprint muestra lo siguiente:
+
+<img width="1634" height="500" alt="Informe de velocidad" src="https://github.com/user-attachments/assets/ac353e3c-952f-4202-b1d6-41b37a9df1ed" />
+
+Al contrario que el sprint anterior, el equipo ha logrado cumplir todos los objetivos sin necesidad de tener que ampliar la duración del sprint, indicando así un aumento de rendimiento y eficiencia de trabajo.
+
 
 
 
