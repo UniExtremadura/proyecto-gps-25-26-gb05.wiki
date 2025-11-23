@@ -82,7 +82,7 @@ El **informe de trabajo realizado** tiene tres campos de estimación distintos q
 
 Debido a un error en la configuración, los tiempos de completado de las **historias de usuario** realizadas no se ven reflejados de manera correcta en el sprint, pues, aunque todos los tiempos de las subtareas están registrados, estos no se han trasladado a las historias o a las épicas correspondientes, registrando un total de 0 horas de trabajo realizado o de trabajo a realizar:
 
-<img width="1665" height="850" alt="Informe de trabajo completado: tiempo(gráfica)" src="https://github.com/user-attachments/assets/63ed038d-c213-412c-9419-d26e2d879d97" />
+<img width="1665" height="500" alt="Informe de trabajo completado: tiempo(gráfica)" src="https://github.com/user-attachments/assets/63ed038d-c213-412c-9419-d26e2d879d97" />
 
 Lo mismo ocurre con la tabla correspondiente a la gráfica mostrada:
 
