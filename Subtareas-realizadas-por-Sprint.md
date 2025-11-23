@@ -69,7 +69,7 @@ En este sprint se han realizado las siguientes historias de usuario:
 * Recibir notificaciones sobre lanzamientos o eventos
 > **SUBTAREAS**: Crear vista de notificaciones (campanita), crear lógica para enviar notificaciones de lanzamientos o eventos de artistas seguidos, crear endpoint de consultar notificaciones y crear endpoint de eliminar notificación.
 
-> Realizado por _.
+> Realizado por Pablo y Alejandro.
 
 * Gestionar el envío de un producto
 > **SUBTAREAS**: Crear endpoint para modificar estado de envío de un producto y crear vista de administrador para establecer el estado de envío de un producto.
@@ -98,4 +98,39 @@ En este sprint se han realizado las siguientes historias de usuario:
 
 # 3º Sprint
 
-_WIP_
+En este sprint se han realizado las siguientes historias de usuario:
+
+* Visualizar perfil de un artista
+> **SUBTAREAS**: Crear vista de perfil de artista, crear endpoint de consultar perfil de artista y definir modelo de datos para perfil de artista.
+
+> Realizado por Daniel.
+
+* Personalizar el perfil de un artista
+> **SUBTAREAS**: Crear vista de editar perfil de artista y crear endpoint de editar perfil de artista.
+
+> Realizado por Miguel.
+
+* Buscar artistas por diferentes filtros
+> **SUBTAREAS**: Crear vista de búsqueda de artistas y crear endpoint de búsqueda de artistas.
+
+> Realizado por Alejandro.
+
+* Visualizar perfil de un usuario
+> **SUBTAREAS**: Crear vista de visualizar el perfil de un usuario y desarrollar el endpoint de visualizar el perfil de un usuario.
+
+> Realizado por Pablo.
+
+* Personalizar el perfil de un usuario
+> **SUBTAREAS**: Desarrollar vista de editar perfil de usuario y desarrollar endpoint de editar perfil de usuario.
+
+> Realizado por Iván.
+
+* Buscar usuarios por diferentes filtros
+> **SUBTAREAS**: Desarrollar vista de búsqueda de usuarios y desarrollar endpoint de búsqueda de usuarios.
+
+> Realizado por Daniel y Miguel.
+
+* Obtener las estadísticas y el rendimiento de lanzamientos
+> **SUBTAREAS**: Inicializar servicio de estadísticas, desarrollar endpoint de estadísticas de un artista, desarrollar endpoint de estadísticas de un usuario, desarrollar endpoint de estadísticas globales de canciones, desarrollar endpoint de estadísticas globales de álbumes, desarrollar vista de estadísticas de usuario, desarrollar vista de estadísticas de artista y desarrollar vista de estadísticas globales.
+
+> Realizado por Iván, Pablo y Alejandro.
