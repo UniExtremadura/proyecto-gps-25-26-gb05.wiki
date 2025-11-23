@@ -154,7 +154,7 @@ En la gráfica vemos que el equipo no tuvo un avance uniforme cercano a la _dire
 
 Dicha conclusión la podemos evidenciar también la tabla que describe a la gráfica:
 
-<img width="1701" height="600" alt="image" src="https://github.com/user-attachments/assets/0b24fa77-f48c-4653-8875-7f84d05e50d9" />
+<img width="1701" height="500" alt="image" src="https://github.com/user-attachments/assets/0b24fa77-f48c-4653-8875-7f84d05e50d9" />
 
 En el caso del **Informe de Puntos de historia** nos encontramos una gráfica y una tabla sin cambios pues la estimación que ha usado el equipo para el proyecto ha sido en base al tiempo, en lugar de en base a puntos de historia:
 
@@ -170,19 +170,19 @@ Esto no refleja un trabajo idóneo del equipo, pero tiene sentido pues cada miem
 
 Esto también se ve reflejado en la tabla que acompaña a la gráfica anterior del **Informe de Recuento de actividades**:
 
-<img width="1699" height="600" alt="image" src="https://github.com/user-attachments/assets/d8ab20e7-c236-45f5-ab65-5260564b8658" />
+<img width="1699" height="500" alt="image" src="https://github.com/user-attachments/assets/d8ab20e7-c236-45f5-ab65-5260564b8658" />
 
 ### Informe del trabajo pendiente
 
 En el **Informe de Tiempo estimado**, nos encontramos con la siguiente gráfica:
 
-<img width="1212" height="600" alt="Informe del trabajo pendiente: Tiempo (gráfica)" src="https://github.com/user-attachments/assets/3420d5ff-9dd0-4952-8c02-407b3c43649b" />
+<img width="1701" height="600" alt="image" src="https://github.com/user-attachments/assets/34623e51-8327-4571-b1cb-e385a49be1a0" />
 
 Vemos en la gráfica el comportamiento indicado en el **Informe de trabajo realizado** donde el equipo no sigue un avance uniforme en el cierre de subtareas a tiempo sino que tuvo un avance lento y luego tuvo ciertas jornadas intensivas en las que se cerraron tareas pendientes.
 
 En el mismo informe podemos ver que durante el desarrollo del Sprint hubo un ligero cambio en dos **Historias de usuario**, pues se aumentó el tiempo de estimación de las mismas al ver al detalle lo que había que hacer en cada una:
 
-<img width="1692" height="261" alt="image" src="https://github.com/user-attachments/assets/0840e70b-c9bf-4924-8ec5-2aa16dca6cd4" />
+<img width="1692" height="180" alt="image" src="https://github.com/user-attachments/assets/0840e70b-c9bf-4924-8ec5-2aa16dca6cd4" />
 
 Además en el informe también podemos ver dos tablas con las **Historias de usuario** incompletas y completadas durante el Sprint evidenciando que el equipo realizó por completo el trabajo estimado para el Sprint:
 
@@ -194,11 +194,11 @@ En el caso del **Informe de Puntos de historia** nos encontramos con lo mismo qu
 
 En el **Informe de Recuento de actividades** encontramos lo siguiente:
 
-<img width="1703" height="600" alt="image" src="https://github.com/user-attachments/assets/bde9e709-43d1-40e2-876c-cbe37e1d40e3" />
+<img width="1703" height="500" alt="image" src="https://github.com/user-attachments/assets/bde9e709-43d1-40e2-876c-cbe37e1d40e3" />
 
 La gráfica se corresponde con lo comentado para el **Informe de Tiempo estimado** donde el equipo no tuvo un avance uniforme al completar actividades sino que tuvo un inicio más lento al ideal pero cerca de la mitad del Sprint tuvo un gran avance generando líneas parecidas a las verticales.
 
-<img width="1594" height="600" alt="Informe de trabajo pendiente: Recuento de actividades (tabla)" src="https://github.com/user-attachments/assets/cfd0aa68-30bd-4f7c-b14d-6942b8910a07" />
+<img width="1594" height="500" alt="Informe de trabajo pendiente: Recuento de actividades (tabla)" src="https://github.com/user-attachments/assets/cfd0aa68-30bd-4f7c-b14d-6942b8910a07" />
 
 Además en el informe también podemos ver, al igual que con el **Informe de Tiempo estimado**, dos tablas con las **Historias de usuario** incompletas y completadas durante el Sprint evidenciando que el equipo realizó por completo el trabajo estimado para el Sprint:
 
@@ -208,6 +208,6 @@ Además en el informe también podemos ver, al igual que con el **Informe de Tie
 
 En el **Informe de velocidad** nos encontramos con el siguiente gráfico:
 
-<img width="1720" height="600" alt="image" src="https://github.com/user-attachments/assets/7626788e-0ffc-44a7-ac56-16f05490f2ce" />
+<img width="1720" height="600" alt="image" src="https://github.com/user-attachments/assets/883ef44f-5517-46ab-8fe2-472832a9415f" />
 
 En el gráfico se evidencia lo comentado en el **Informe del trabajo pendiente** donde el equipo completó todo el trabajo estimado en el inicio del Sprint pero en cuanto al tiempo, tuvo que incrementar la estimación hecha unas 2 horas y 50 minutos más debido a un par de **Historias de usuario** que al ser revisadas con detalles se ha visto que demorarían más tiempo en completarse que el estimado inicialmente.
