@@ -31,6 +31,11 @@ Este servicio es el encargado de servir y almacenar toda la información de car�
 * **MinIO**. Gestor de buckets de código abierto compatible con la api de AWS S3. Usado para el almacenamiento de archivos.
 
 ### Servicio de Estadísticas
+Este servicio es el encargado de calcular toda la información de las estadísticas. Las tecnologías utilizadas son las siguientes:
+* **Python**. Lenguaje en el que está hecho el servicio.
+* **Redis**. Base de datos que permite almacenar la información de las estadísticas en caché para acceder rapidamente a ellas.
+* **FastAPI**. FrameWork para crear apis en Python.
+
 
 ### Servicio de Frontend
 Este servicio es el encargado de servir el frontend de la aplicación web. Las tecnologías utilizadas son las siguientes:
