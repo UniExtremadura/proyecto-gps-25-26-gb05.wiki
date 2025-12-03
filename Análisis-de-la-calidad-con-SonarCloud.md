@@ -83,7 +83,7 @@ En la siguiente gráfica se muestra la mejora en el número de incidencias del s
 En la siguiente gráfica se muestra la mejora en el número de incidencias del servicio de Usuarios, pasando de 28 incidencias iniciales a 23.
 ![](https://imgpx.com/f8KKM8nFjPFc.png)
 
-#Servicio de Contenidos
+# Servicio de Contenidos
 
 Analisis realizado por **Daniel Barrantes Pulido**
 
