@@ -142,6 +142,14 @@ En la siguiente gráfica se muestra la mejora en el número de incidencias, pasa
 <img width="806" height="694" alt="image" src="https://github.com/user-attachments/assets/32af7f48-22df-49b9-9b3c-f66c89b1dd1b" />
 
 
+# Servicio de estadísticas (Pablo Rebanales Álvarez)
+
+* Proyecto de SonarCloud: []().
+
+* Fork del repositorio: []().
+
+## Porblema 1: 
+### Rama: hotfix/reflector-as-readonly
 
 
 
