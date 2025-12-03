@@ -124,6 +124,24 @@ Analisis realizado por **Daniel Barrantes Pulido**
 
 <img width="1200" height="170" alt="image" src="https://github.com/user-attachments/assets/9c3ab1f7-c9fe-4045-8cdc-31f8b7f0bc88" />
 
+### Preferencia de Number.parseInt antes que parseInt
+
+<img width="704" height="204" alt="image" src="https://github.com/user-attachments/assets/0048bcc1-8903-4107-9fde-ae690d1be296" />
+
+* Resuelto en la nueva rama `hotfix/number-parse-int`
+
+### Análisis tras el hotfix:
+
+<img width="1200" height="170" alt="image" src="https://github.com/user-attachments/assets/072ee3c6-4748-459e-ac46-a69045c5eb9e" />
+
+
+### Mejora final del servicio
+
+En la siguiente gráfica se muestra la mejora en el número de incidencias, pasando de 96 incidencias a 93 (pues el arreglo del constructor llevo a lugar a un nuevo issue debido a un signo ! mal puesto).
+
+<img width="806" height="694" alt="image" src="https://github.com/user-attachments/assets/32af7f48-22df-49b9-9b3c-f66c89b1dd1b" />
+
+
 
 
 
