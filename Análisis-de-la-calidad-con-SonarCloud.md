@@ -144,15 +144,41 @@ En la siguiente gráfica se muestra la mejora en el número de incidencias, pasa
 
 # Servicio de estadísticas (Pablo Rebanales Álvarez)
 
-* Proyecto de SonarCloud: []().
+* Proyecto de SonarCloud: [https://sonarcloud.io/project/overview?id=Casqui01_proyecto-gps-25-26-gb05-estadisticas-SC](https://sonarcloud.io/project/overview?id=Casqui01_proyecto-gps-25-26-gb05-estadisticas-SC).
 
-* Fork del repositorio: []().
+* Fork del repositorio: [https://github.com/Casqui01/proyecto-gps-25-26-gb05-estadisticas-SC](https://github.com/Casqui01/proyecto-gps-25-26-gb05-estadisticas-SC).
 
-## Porblema 1: 
-### Rama: hotfix/reflector-as-readonly
+## Incidencias resueltas
 
+### Renombrar una variable local para cumplir una expresión regular
+![](https://imgpx.com/en/3ObghHQy5njW)
+* Resuelto en la rama: `hotfix/rename-local-variable`.
 
+Análisis tras la integración de la rama:
+![](https://imgpx.com/en/aLTjhKVyH1TN)
 
+### Renombrar una variable local para cumplir una expresión regular 2
+![](https://imgpx.com/en/b7FVr6gSJUOe)
+* Resuelto en la rama: `hotfix/rename-local-variable2`.
 
+Análisis tras la integración de la rama:
+![](https://imgpx.com/en/anfZHcm9TfXf)
 
+### Eliminar un parámetro que no se usa
+![](https://imgpx.com/en/CUFIJ77tdgJi)
+* Resuelto en la rama: `hotfix/remove-unused-parameter`.
+
+Análisis tras la integración de la rama:
+![](https://imgpx.com/en/O077appLDUBw)
+
+### Renombrar una función para cumplir una expresión regular
+![](https://imgpx.com/en/ltZ5yDuxBG9b)
+* Resuelto en la rama: `hotfix/rename-function`.
+
+Análisis tras la integración de la rama:
+![](https://imgpx.com/en/cir5cM2JKvKS)
+
+### Mejora final del servicio
+En la siguiente gráfica se muestra la mejora en el número de incidencias del servicio, pasando de 44 incidencias iniciales a 40.
+![](https://imgpx.com/en/7vPLQqvlORyA)
 
