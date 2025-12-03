@@ -110,19 +110,19 @@ Analisis realizado por **Daniel Barrantes Pulido**
 
 * Reemplazar operador ternario por sentencia independiente.
 
-<img width="1046" height="341" alt="problema" src="https://github.com/user-attachments/assets/7cc03068-ca11-4bdf-a654-beeb3b3098a8" />
+<img width="1046" height="200" alt="problema" src="https://github.com/user-attachments/assets/7cc03068-ca11-4bdf-a654-beeb3b3098a8" />
 
 ### Rama: `hotfix/use-input-button`
 
 * Usar etiquetas <input> o <button> en lugar del rol "button".
 
-<img width="1038" height="182" alt="problema-2" src="https://github.com/user-attachments/assets/fc5bbc5a-58e4-4e10-b137-2ce0a5ce77c7" />
+<img width="1038" height="100" alt="problema-2" src="https://github.com/user-attachments/assets/fc5bbc5a-58e4-4e10-b137-2ce0a5ce77c7" />
 
 ### Rama: `hotfix/number-parseint`
 
 * Preferible usar `Number.parseInt` sobre `parseInt`.
 
-<img width="1038" height="148" alt="problema-3" src="https://github.com/user-attachments/assets/40717892-a891-4db1-baeb-8f1b145e6842" />
+<img width="1038" height="100" alt="problema-3" src="https://github.com/user-attachments/assets/40717892-a891-4db1-baeb-8f1b145e6842" />
 
 ### Rama: `hotfix/anchor-button`
 
@@ -132,5 +132,5 @@ Analisis realizado por **Daniel Barrantes Pulido**
 
 ### Mejora final del servicio
 En la siguiente gráfica se muestra la mejora en el número de incidencias del servicio de Front-end, pasando de 524 incidencias iniciales a 508.
-<img width="1143" height="672" alt="numero-problemas-iniciales" src="https://github.com/user-attachments/assets/54858ab6-b85b-45d7-8912-f3e861ed006e" />
-<img width="1111" height="671" alt="numero-problemas-finales" src="https://github.com/user-attachments/assets/6c80879b-cdd7-4660-a641-34d142990e6f" />
+<img width="1000" height="450" alt="numero-problemas-iniciales" src="https://github.com/user-attachments/assets/54858ab6-b85b-45d7-8912-f3e861ed006e" />
+<img width="1000" height="450" alt="numero-problemas-finales" src="https://github.com/user-attachments/assets/6c80879b-cdd7-4660-a641-34d142990e6f" />
