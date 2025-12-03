@@ -82,3 +82,19 @@ En la siguiente gráfica se muestra la mejora en el número de incidencias del s
 ### Mejora final del servicio
 En la siguiente gráfica se muestra la mejora en el número de incidencias del servicio de Usuarios, pasando de 28 incidencias iniciales a 23.
 ![](https://imgpx.com/f8KKM8nFjPFc.png)
+
+#Servicio de Contenidos
+
+Analisis realizado por **Daniel Barrantes Pulido**
+
+* Proyecto de Sonar Cloud: https://sonarcloud.io/project/overview?id=Danny5249_proyecto-gps-25-26-gb05-contenidos-SCç
+* Fork del repositorio: https://github.com/Danny5249/proyecto-gps-25-26-gb05-contenidos-SC
+
+## Análisis inicial
+
+<img width="1394" height="165" alt="Imagen de analisis inicial" src="https://github.com/user-attachments/assets/0e6dbe4c-e310-49c7-aea8-925c05f569b2" />
+
+## Incidencias resueltas
+
+### 
+
