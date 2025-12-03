@@ -116,13 +116,13 @@ Analisis realizado por **Daniel Barrantes Pulido**
 
 * Usar etiquetas <input> o <button> en lugar del rol "button".
 
-<img width="1038" height="100" alt="problema-2" src="https://github.com/user-attachments/assets/fc5bbc5a-58e4-4e10-b137-2ce0a5ce77c7" />
+<img width="1038" height="150" alt="problema-2" src="https://github.com/user-attachments/assets/fc5bbc5a-58e4-4e10-b137-2ce0a5ce77c7" />
 
 ### Rama: `hotfix/number-parseint`
 
 * Preferible usar `Number.parseInt` sobre `parseInt`.
 
-<img width="1038" height="100" alt="problema-3" src="https://github.com/user-attachments/assets/40717892-a891-4db1-baeb-8f1b145e6842" />
+<img width="1038" height="150" alt="problema-3" src="https://github.com/user-attachments/assets/40717892-a891-4db1-baeb-8f1b145e6842" />
 
 ### Rama: `hotfix/anchor-button`
 
