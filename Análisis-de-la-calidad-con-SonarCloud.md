@@ -180,5 +180,5 @@ Análisis tras la integración de la rama:
 
 ### Mejora final del servicio
 En la siguiente gráfica se muestra la mejora en el número de incidencias del servicio, pasando de 44 incidencias iniciales a 40.
-![](https://imgpx.com/en/7vPLQqvlORyA)
+![](https://imgpx.com/en/lEM7aslfAt6z.png)
 
