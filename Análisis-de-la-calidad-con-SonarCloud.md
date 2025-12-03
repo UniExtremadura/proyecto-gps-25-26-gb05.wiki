@@ -92,50 +92,41 @@ Analisis realizado por **Daniel Barrantes Pulido**
 
 ## Análisis inicial
 
-<img width="1394" height="165" alt="Imagen de analisis inicial" src="https://github.com/user-attachments/assets/0e6dbe4c-e310-49c7-aea8-925c05f569b2" />
+<img width="1200" height="165" alt="Imagen de analisis inicial" src="https://github.com/user-attachments/assets/0e6dbe4c-e310-49c7-aea8-925c05f569b2" />
 
 ## Incidencias resueltas
+### Función asíncrona fuera del constructor
+![](https://imgpx.com/zRJqP3Sg9zNL.png)
 
-### 
+* Resuelto en la nueva rama `hotfix/async-operation-outside-constructor`
 
-# Servicio Front-end (Miguel Alejandro García Sevilla)
+### Análisis tras el hotfix:
 
-* Proyecto de SonarCloud: [https://sonarcloud.io/project/overview?id=MiguelGarcia23_proyecto-gps-25-26-gb05-frontend-SC](https://sonarcloud.io/project/overview?id=MiguelGarcia23_proyecto-gps-25-26-gb05-frontend-SC).
+<img width="1200" height="165" alt="AnalisisTrasFix" src="https://github.com/user-attachments/assets/6ccc652a-3cec-41ca-8868-be9d873ef4b0" />
 
-* Fork del repositorio: [https://github.com/MiguelGarcia23/proyecto-gps-25-26-gb05-frontend-SC](https://github.com/MiguelGarcia23/proyecto-gps-25-26-gb05-frontend-SC).
+### Reflector leído pero nunca reasignado
 
-## Incidencias resueltas
+<img width="846" height="230" alt="Reflector no reasignado" src="https://github.com/user-attachments/assets/723bc392-bde1-4d64-ba37-bbaccbfa559e" />
 
-### Rama: `hotfix/nested-ternary-operation`
+* Resuelto en la nueva rama `hotfix/mark-reflector-as-readonly` 
 
-* Reemplazar operador ternario por sentencia independiente.
+### Análisis tras el hotfix:
 
-<img width="480" height="200" alt="numero-errores-inicial" src="https://github.com/user-attachments/assets/4395f4f9-c35b-42dd-9aa2-d217406d953f" />
-<img width="1046" height="300" alt="problema" src="https://github.com/user-attachments/assets/7cc03068-ca11-4bdf-a654-beeb3b3098a8" />
-<img width="480" height="200" alt="numero-errores-ej1" src="https://github.com/user-attachments/assets/2313ae78-20a6-4fa6-9a79-b26c145628b8" />
+<img width="1200" height="166" alt="Analisis tras hotfix" src="https://github.com/user-attachments/assets/f1496860-c990-4f82-89e2-897568c67fa7" />
 
-### Rama: `hotfix/use-input-button`
+### Elemento importado pero no empleado (CacheModule)
 
-* Usar etiquetas <input> o <button> en lugar del rol "button".
+<img width="797" height="185" alt="CacheModule no usado" src="https://github.com/user-attachments/assets/851ef321-56a6-419d-bfb6-006c546f23fa" />
 
-<img width="1038" height="150" alt="problema-2" src="https://github.com/user-attachments/assets/fc5bbc5a-58e4-4e10-b137-2ce0a5ce77c7" />
-<img width="480" height="200" alt="numero-errores-ej2" src="https://github.com/user-attachments/assets/8bc676cf-8320-4648-a5fb-75f0bb567af9" />
+* Resuelto en la nueva rama `hotfix/remove-unused-import`
 
-### Rama: `hotfix/number-parseint`
+### Análisis tras el hotfix:
 
-* Preferible usar `Number.parseInt` sobre `parseInt`.
+<img width="1200" height="170" alt="image" src="https://github.com/user-attachments/assets/9c3ab1f7-c9fe-4045-8cdc-31f8b7f0bc88" />
 
-<img width="1038" height="150" alt="problema-3" src="https://github.com/user-attachments/assets/40717892-a891-4db1-baeb-8f1b145e6842" />
-<img width="480" height="200" alt="numero-errores-ej3" src="https://github.com/user-attachments/assets/4684fc40-a5b8-40cd-8579-8a1c394009fc" />
 
-### Rama: `hotfix/anchor-button`
 
-* `Anchor` usado como `button`.
 
-<img width="695" height="751" alt="problema-4-completo" src="https://github.com/user-attachments/assets/0b12097d-9fde-48f9-a6a9-44df0341b4c3" />
-<img width="480" height="200" alt="numero-errores-final" src="https://github.com/user-attachments/assets/ee259026-ca0d-4d61-a847-996cc60deaa6" />
 
-### Mejora final del servicio
-En la siguiente gráfica se muestra la mejora en el número de incidencias del servicio de Front-end, pasando de 524 incidencias iniciales a 508.
-<img width="1000" height="450" alt="numero-problemas-iniciales" src="https://github.com/user-attachments/assets/54858ab6-b85b-45d7-8912-f3e861ed006e" />
-<img width="1000" height="450" alt="numero-problemas-finales" src="https://github.com/user-attachments/assets/6c80879b-cdd7-4660-a641-34d142990e6f" />
+
+
