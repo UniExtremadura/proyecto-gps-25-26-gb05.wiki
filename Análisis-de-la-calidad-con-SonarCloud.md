@@ -148,6 +148,8 @@ En la siguiente gráfica se muestra la mejora en el número de incidencias, pasa
 
 * Fork del repositorio: [https://github.com/Casqui01/proyecto-gps-25-26-gb05-estadisticas-SC](https://github.com/Casqui01/proyecto-gps-25-26-gb05-estadisticas-SC).
 
+¡¡¡ NOTA: Se ha tenido que pasar todo lo de la rama develop a la rama main, para que SonarQube detectase los ficheros correctamente !!!
+
 ## Incidencias resueltas
 
 ### Renombrar una variable local para cumplir una expresión regular
