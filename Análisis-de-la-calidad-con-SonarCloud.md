@@ -157,7 +157,7 @@ En la siguiente gráfica se muestra la mejora en el número de incidencias, pasa
 * Resuelto en la rama: `hotfix/rename-local-variable`.
 
 Análisis tras la integración de la rama:
-NOTA: Se han realizado 2 commits y 2 merges debido a que se me olvidó cambiar el nombre de la variable al final del fichero.
+> NOTA: Se han realizado 2 commits y 2 merges debido a que se me olvidó cambiar el nombre de la variable al final del fichero.
 ![](https://imgpx.com/en/wJkgtBNYIf2z.png)
 
 ### Renombrar una variable local para cumplir una expresión regular 2
