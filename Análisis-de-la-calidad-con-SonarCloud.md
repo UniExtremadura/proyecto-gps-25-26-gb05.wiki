@@ -151,32 +151,32 @@ En la siguiente gráfica se muestra la mejora en el número de incidencias, pasa
 ## Incidencias resueltas
 
 ### Renombrar una variable local para cumplir una expresión regular
-![](https://imgpx.com/en/3ObghHQy5njW)
+![](https://imgpx.com/en/ifp2Dl2PWuFK.png)
 * Resuelto en la rama: `hotfix/rename-local-variable`.
 
 Análisis tras la integración de la rama:
-![](https://imgpx.com/en/aLTjhKVyH1TN)
+![](https://imgpx.com/en/wJkgtBNYIf2z.png)
 
 ### Renombrar una variable local para cumplir una expresión regular 2
-![](https://imgpx.com/en/b7FVr6gSJUOe)
+![](https://imgpx.com/en/KuDjemTfgZ0G.png)
 * Resuelto en la rama: `hotfix/rename-local-variable2`.
 
 Análisis tras la integración de la rama:
-![](https://imgpx.com/en/anfZHcm9TfXf)
+![](https://imgpx.com/en/rspB9iT7uryH.png)
 
 ### Eliminar un parámetro que no se usa
-![](https://imgpx.com/en/CUFIJ77tdgJi)
+![](https://imgpx.com/en/y5JRrDpRo8TP.png)
 * Resuelto en la rama: `hotfix/remove-unused-parameter`.
 
 Análisis tras la integración de la rama:
-![](https://imgpx.com/en/O077appLDUBw)
+![](https://imgpx.com/en/V9iMJcRefQR1.png)
 
 ### Renombrar una función para cumplir una expresión regular
-![](https://imgpx.com/en/ltZ5yDuxBG9b)
+![](https://imgpx.com/en/YZBFfOPoWPT3.png)
 * Resuelto en la rama: `hotfix/rename-function`.
 
 Análisis tras la integración de la rama:
-![](https://imgpx.com/en/cir5cM2JKvKS)
+![](https://imgpx.com/en/d2Q8zynxxTz0.png)
 
 ### Mejora final del servicio
 En la siguiente gráfica se muestra la mejora en el número de incidencias del servicio, pasando de 44 incidencias iniciales a 40.
