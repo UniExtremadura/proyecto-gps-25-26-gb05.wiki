@@ -144,9 +144,9 @@ En la siguiente gráfica se muestra la mejora en el número de incidencias, pasa
 
 # Servicio de estadísticas (Pablo Rebanales Álvarez)
 
-* Proyecto de SonarCloud: [https://sonarcloud.io/project/overview?id=Casqui01_proyecto-gps-25-26-gb05-estadisticas-SC](https://sonarcloud.io/project/overview?id=Casqui01_proyecto-gps-25-26-gb05-estadisticas-SC).
+* Proyecto de SonarCloud: [https://sonarcloud.io/project/overview?id=Casqui01_proyecto-gps-25-26-gb05-estadisticas-SC](https://sonarcloud.io/project/overview?id=Casqui01_proyecto-gps-25-26-gb05-estadisticas-SC)
 
-* Fork del repositorio: [https://github.com/Casqui01/proyecto-gps-25-26-gb05-estadisticas-SC](https://github.com/Casqui01/proyecto-gps-25-26-gb05-estadisticas-SC).
+* Fork del repositorio: [https://github.com/Casqui01/proyecto-gps-25-26-gb05-estadisticas-SC](https://github.com/Casqui01/proyecto-gps-25-26-gb05-estadisticas-SC)
 
 ¡¡¡ NOTA: Se ha tenido que pasar todo lo de la rama develop a la rama main, para que SonarQube detectase los ficheros correctamente !!!
 
