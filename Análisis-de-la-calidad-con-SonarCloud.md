@@ -201,7 +201,7 @@ En la siguiente gráfica se muestra la mejora en el número de incidencias del s
 
 ### Rama: `hotfix/use-input-button`
 
-* Usar etiquetas <input> o <button> en lugar del rol "button".
+* Usar etiquetas \<input\> o \<button\> en lugar del rol "button".
 <img width="1038" height="150" alt="problema-2" src="https://github.com/user-attachments/assets/fc5bbc5a-58e4-4e10-b137-2ce0a5ce77c7" />
 <img width="480" height="200" alt="numero-errores-ej2" src="https://github.com/user-attachments/assets/8bc676cf-8320-4648-a5fb-75f0bb567af9" />
 
