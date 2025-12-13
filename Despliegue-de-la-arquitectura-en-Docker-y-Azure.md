@@ -1,5 +1,11 @@
 # Práctica 3 - Despliegue de la arquitectura en Docker y Azure
 
+## Enlaces a la arquitectura
+
+* El frontend está disponible en [http://undersounds.98.66.152.129.sslip.io/](http://undersounds.98.66.152.129.sslip.io/)
+* El panel de administración de APISIX está disponible en [http://undersounds.apisix.98.66.152.129.sslip.io/](http://undersounds.apisix.98.66.152.129.sslip.io/)
+* Kibana (para visualizar los datos de Elastic) está disponible en [https://undersounds.kibana.98.66.152.129.sslip.io/](https://undersounds.kibana.98.66.152.129.sslip.io/)
+
 ## Contenerización de los microservicios
 Para desplegar la arquitectura desarrollada hemos optado por la contenerización de la misma. Para ello hemos definido un fichero *Dockerfile* por servicio, así como un fichero *Docker Compose* por servicio que define toda la infraestructura necesaria para que dicho servicio funcione con normalidad (redes internas, bases de datos...)
 
