@@ -79,7 +79,15 @@ Para el despliegue de cada fichero de Docker Compose hemos usado el siguiente co
 `docker compose -p undersounds --profile prod up -d`
 
 #### Servicio de Usuarios
-Este servicio hace uso de una base de datos **PostgreSQL**.
+Se define un servicio llamado usuarios, la imagen se contruye a partir del archivo **Dockerfile** del directorio actual.
+
+Para gestioanr el ciclo de vida, si la aplicaciñon falla, Docker intentará levantarla de nuevo automaticamente, este contenedor no se inicializará hasta que el servicio **usuarios-postgres** haya arrancado.
+
+Se define que **POSTGRESQL_HOST** que es el servicio recien levantado **usuarios-postgres**. Esto es gracias a que Docker utiliza un DNS interno que permite llamar a otros contenedores por su nombre de servicio.
+
+Para el servicio de usuarios-postgres se ha usado una imagen de **postgres:17.6-alpine**. Como el anterior, cada vez que se cae, Docker lo vuelve a levantar automaticamente. Este servicio **solo** se puede comunicar con el servicio de **usuarios**.
+
+Definimos una red interna (**usuarios**) para una comunicación segura entre el servicio **usuarios** y **usuarios-postgres** y una externa (**unsersounds**) para que el servicio **usuarios** se pueda comunicar con otros microservicios.
 
 ```docker
 services:
