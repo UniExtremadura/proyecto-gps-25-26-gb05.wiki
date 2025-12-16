@@ -146,6 +146,68 @@ networks:
 
 #### Servicio de Contenidos
 #### Servicio de Compras
+El servicio compras se construye a partir de un **Dockerfile** ubicado en el mismo directorio. 
+
+Si se presentan fallos en la aplicación, está configurado para que se reinicie automáticamente al definirse variables de entorno, incluyendo el puerto de ejecución (**PORT**), la conexión a MongoDB (**MONGODB_HOST**), credenciales de Supabase, integración con Stripe y las URLs base del resto de servicios del sistema.
+
+La aplicación depende del servicio **compras-mongodb**, que es una instancia de MongoDB que se inicializa con credenciales y un nombre de base definidos por variables de entorno y utiliza un volumen persistente para garantizar que la información se conserve aunque los contenedores se reinicien o se vuelvan a crear.
+
+Ambos servicios se comunican a través de una red interna llamada **compras** y el servicio de compras se conecta a la red externa **undersounds**, lo que le permite interactuar con los demás servicios del sistema.
+
+```
+services:
+  compras:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: always
+    environment:
+      PORT: ${PORT}
+
+      MONGODB_HOST: ${MONGODB_HOST}
+
+      SUPABASE_PROJECT_URL: ${SUPABASE_PROJECT_URL}
+      SUPABASE_SERVICE_ROLE_KEY: ${SUPABASE_SERVICE_ROLE_KEY}
+      SERVICE_AUTH_EMAIL: ${SERVICE_AUTH_EMAIL}
+      SERVICE_AUTH_PASSWORD: ${SERVICE_AUTH_PASSWORD}
+
+      STRIPE_API_KEY: ${STRIPE_API_KEY}
+      STRIPE_WEBHOOK_SECRET: ${STRIPE_WEBHOOK_SECRET}
+
+      CONTENIDOS_SERVICE_BASE_URL: ${CONTENIDOS_SERVICE_BASE_URL}
+      USUARIOS_SERVICE_BASE_URL: ${USUARIOS_SERVICE_BASE_URL}
+      ESTADISTICAS_SERVICE_BASE_URL: ${ESTADISTICAS_SERVICE_BASE_URL}
+      APP_BASE_URL: ${APP_BASE_URL}
+    depends_on:
+      - compras-mongodb
+    networks:
+      compras:
+      undersounds:
+    profiles:
+      - prod
+
+  compras-mongodb:
+    image: bitnami/mongodb:latest
+    container_name: compras-mongodb
+    restart: always
+    environment:
+      MONGODB_ROOT_USER: ${MONGODB_USERNAME}
+      MONGODB_ROOT_PASSWORD: ${MONGODB_PASSWORD}
+      MONGODB_DATABASE: ${MONGODB_DATABASE}
+    volumes:
+      - compras-mongodb-data:/bitnami/mongodb
+    networks:
+      compras:
+
+volumes:
+  compras-mongodb-data:
+
+networks:
+  compras:
+  undersounds:
+    external: true
+```
+
 #### Servicio de Estadísticas
 #### Servicio de Frontend
 
