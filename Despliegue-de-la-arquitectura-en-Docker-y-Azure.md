@@ -42,7 +42,23 @@ CMD ["node", "dist/main.js"]
 ```
 
 #### Servicio de Estadísticas
-El servicio de estadísticas usa un fichero *Dockerfile* distinto, puesto que está desarrollado bajo el framework *FastAPI* (**Python**).
+El servicio de estadísticas usa un fichero *Dockerfile* distinto, puesto que está desarrollado bajo el framework *FastAPI* (**Python**). Define la imagen del microservicio a partir de Python 3.11-slim, instala las dependencias de requirements.txt y copia el código del servicio, exponiendo el puerto 3300 para recibir peticiones externas.
+
+```
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY requirements.txt .
+
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY app ./app
+
+EXPOSE 3300
+
+CMD uvicorn app.main:app --host 0.0.0.0 --port $PORT
+```
 
 #### Servicio de Frontend
 El servicio de Frontend es particular, puesto que en vez de ejecutarse como tal, se compila (React -> HTML, CSS, JS) y se ejecuta bajo un servidor *NGINX*.
@@ -81,7 +97,7 @@ Para el despliegue de cada fichero de Docker Compose hemos usado el siguiente co
 #### Servicio de Usuarios
 Se define un servicio llamado usuarios, la imagen se contruye a partir del archivo **Dockerfile** del directorio actual.
 
-Para gestioanr el ciclo de vida, si la aplicaciñon falla, Docker intentará levantarla de nuevo automaticamente, este contenedor no se inicializará hasta que el servicio **usuarios-postgres** haya arrancado.
+Para gestionar el ciclo de vida, si la aplicación falla, Docker intentará levantarla de nuevo automaticamente, este contenedor no se inicializará hasta que el servicio **usuarios-postgres** haya arrancado.
 
 Se define que **POSTGRESQL_HOST** que es el servicio recien levantado **usuarios-postgres**. Esto es gracias a que Docker utiliza un DNS interno que permite llamar a otros contenedores por su nombre de servicio.
 
@@ -145,6 +161,8 @@ networks:
 ```
 
 #### Servicio de Contenidos
+//TODO
+
 #### Servicio de Compras
 El servicio compras se construye a partir de un **Dockerfile** ubicado en el mismo directorio. 
 
@@ -209,7 +227,73 @@ networks:
 ```
 
 #### Servicio de Estadísticas
+Se define un servicio llamado estadisticas, la imagen se contruye a partir del archivo **Dockerfile** en el directorio actual.
+
+Para gestionar el ciclo de vida, si la aplicación falla, Docker intentará levantarla de nuevo automáticamente. Este contenedor no se inicializará hasta que el servicio **estadísticas-redis** haya arrancado.
+
+La aplicación depende del servicio **estadisticas-redis**, que es una instancia de Redis que mapea los puertos y utiliza un volumen persistente para garantizar que la información se conserve aunque los contenedores se reinicien o se vuelvan a crear.
+
+Ambos servicios se comunican a través de una red interna llamada **estadisticas** y el servicio de estadisticas se conecta a la red externa **undersounds**, lo que le permite interactuar con los demás servicios del sistema.
+
+```
+services:
+  estadisticas:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: estadisticas
+    restart: always
+    ports:
+      - "3300:${PORT}"
+    environment:
+      PORT: ${PORT}
+
+      CONTENIDOS_SERVICE_BASE_URL: ${CONTENIDOS_SERVICE_BASE_URL}
+      USUARIOS_SERVICE_BASE_URL: ${USUARIOS_SERVICE_BASE_URL}
+      COMPRAS_SERVICE_BASE_URL: ${COMPRAS_SERVICE_BASE_URL}
+      FRONTEND_SERVICE_BASE_URL: ${FRONTEND_SERVICE_BASE_URL}
+      ESTADISTICAS_SERVICE_BASE_URL: ${ESTADISTICAS_SERVICE_BASE_URL}
+      
+      CONTENIDOS_SERVICE_PORT: ${CONTENIDOS_SERVICE_PORT}
+      USUARIOS_SERVICE_PORT: ${USUARIOS_SERVICE_PORT}
+      COMPRAS_SERVICE_PORT: ${COMPRAS_SERVICE_PORT}
+      ESTADISTICAS_SERVICE_PORT: ${ESTADISTICAS_SERVICE_PORT}
+      
+      APP_BASE_URL: ${APP_BASE_URL}
+
+      REDIS_HOST: ${REDIS_HOST}
+      REDIS_PORT: ${REDIS_PORT}
+
+    depends_on:
+      - estadisticas-redis
+    networks:
+      - estadisticas
+      - undersounds
+    profiles:
+      - prod
+
+  estadisticas-redis:
+    image: redis:latest
+    container_name: estadisticas-redis
+    restart: always
+    ports:
+      - "3201:6379"
+    volumes:
+      - estadisticas-redis:/data
+    networks:
+      - estadisticas
+
+volumes:
+  estadisticas-redis:
+
+networks:
+  estadisticas:
+  undersounds:
+    external: true
+```
+
 #### Servicio de Frontend
+//TODO
 
 ### Arquitectura resultante
 (imagen de arquitectura por redes y subredes en draw.io)
