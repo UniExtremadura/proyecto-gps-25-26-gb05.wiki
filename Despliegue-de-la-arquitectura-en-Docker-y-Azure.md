@@ -45,19 +45,26 @@ CMD ["node", "dist/main.js"]
 El servicio de estadísticas usa un fichero *Dockerfile* distinto, puesto que está desarrollado bajo el framework *FastAPI* (**Python**). Define la imagen del microservicio a partir de Python 3.11-slim, instala las dependencias de requirements.txt y copia el código del servicio, exponiendo el puerto 3300 para recibir peticiones externas.
 
 ```
-FROM python:3.11-slim
+FROM python:3.12-slim
+
+# Definimos una variable de entorno por defecto para el puerto
+ENV PORT=3300
 
 WORKDIR /app
 
 COPY requirements.txt .
 
+# Instalamos dependencias
 RUN pip install --no-cache-dir -r requirements.txt
 
+# Copiamos el contenido de la carpeta local "app" a la carpeta "/app/app" del contenedor
 COPY app ./app
 
-EXPOSE 3300
+# Exponemos el puerto (informativo)
+EXPOSE $PORT
 
-CMD uvicorn app.main:app --host 0.0.0.0 --port $PORT
+# Usamos la sintaxis de lista, pero llamando a un shell para que reconozca $PORT
+CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT}"]
 ```
 
 #### Servicio de Frontend
@@ -161,7 +168,191 @@ networks:
 ```
 
 #### Servicio de Contenidos
-//TODO
+Este servicio tendrá dos archivos de docker compose aparte del de Coolify, **docker-compose.yml** y **docker-compose-apigateway.yml**.
+
+El primero se encargará de levantar el servicio de **Contenidos** desde el archivo **Dockerfile**, la **base de datos de mongo**, el **Bucket de MinIO**, **elasticsearch**, **kibana** y una base de datos de **Redis**.
+
+También se definen una estructura de red con dos redes, **contenidos** y **undersounds**. La primera es la red interna privada donde los servicios definidos se comunican entre ellos. La segunda es para comunicarse con el resto de servicios.
+
+El segundo se encarga del despliegue del **apigateway**. Este archivo define la infraestructura necesaria para desplegar **Apache APISIX**, un API Gateway de alto rendimiento, junto con su base de datos de configuración y su panel de control.
+APISIX no guarda su configuración en una base de datos SQL tradicional; utiliza etcd, un almacén de clave-valor distribuido. Esto se define en el servicio **etcd**. El servicio **apisix** es la "puerta de enlace" o Proxy que recibirá las peticiones de los clientes.
+El último servicio, **apisix-dashboard** es la herramienta visual para gestionar APISIX sin tener que usar la API directamente (crear rutas, servicios, plugins, etc.).
+
+Por último, se definen una estructura de red con dos redes, **apisix** y **undersounds**. La primera es la red interna privada donde los tres servicios definidos se comunican entre ellos. La segunda es para comunicarse con el resto de servicios.
+
+**docker-compose.yml**
+```
+services:
+  contenidos:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: contenidos
+    restart: always
+    environment:
+      PORT: ${PORT}
+
+      SUPABASE_PROJECT_URL: ${SUPABASE_PROJECT_URL}
+      SUPABASE_SERVICE_ROLE_KEY: ${SUPABASE_SERVICE_ROLE_KEY}
+      SERVICE_AUTH_EMAIL: ${SERVICE_AUTH_EMAIL}
+      SERVICE_AUTH_PASSWORD: ${SERVICE_AUTH_PASSWORD}
+
+      MONGODB_HOST: ${MONGODB_HOST}
+
+      BUCKET_ENDPOINT: http://contenidos-storage:9000
+      BUCKET_REGION: ${BUCKET_REGION}
+      BUCKET_ACCESS_KEY: ${BUCKET_ACCESS_KEY}
+      BUCKET_SECRET_KEY: ${BUCKET_SECRET_KEY}
+
+      USUARIOS_SERVICE_BASE_URL: ${USUARIOS_SERVICE_BASE_URL}
+      COMPRAS_SERVICE_BASE_URL: ${COMPRAS_SERVICE_BASE_URL}
+      ESTADISTICAS_SERVICE_BASE_URL: ${ESTADISTICAS_SERVICE_BASE_URL}
+
+      ELASTICSEARCH_HOST: http://contenidos-elasticsearch:9200
+
+      BULLMQ_REDIS_HOST: "contenidos-redis"
+      BULLMQ_REDIS_PORT: 6379
+
+      MAIL_APP_PASSWORD: ${MAIL_APP_PASSWORD}
+      APP_BASE_URL: ${APP_BASE_URL}
+    depends_on:
+      - contenidos-mongodb
+      - contenidos-storage
+      - contenidos-redis
+      - contenidos-elasticsearch
+    networks:
+      contenidos:
+      undersounds:
+    profiles:
+      - prod
+
+  contenidos-mongodb:
+    image: bitnami/mongodb:latest
+    container_name: contenidos-mongodb
+    restart: always
+    environment:
+      MONGODB_ROOT_USER: ${MONGODB_USERNAME}
+      MONGODB_ROOT_PASSWORD: ${MONGODB_PASSWORD}
+      MONGODB_DATABASE: ${MONGODB_DATABASE}
+    volumes:
+      - contenidos-mongodb-data:/bitnami/mongodb
+    networks:
+      contenidos:
+
+  contenidos-storage:
+    # image: minio/minio:RELEASE.2025-04-22T22-12-26Z
+    image: minio/minio:latest
+    container_name: contenidos-storage
+    restart: always
+    environment:
+      MINIO_ROOT_USER: ${BUCKET_ACCESS_KEY}
+      MINIO_ROOT_PASSWORD: ${BUCKET_SECRET_KEY}
+    volumes:
+      - contenidos-storage-data:/data
+    command: minio server /data --console-address ":9001"
+    networks:
+      contenidos:
+      undersounds:
+
+  contenidos-elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:9.2.0
+    container_name: contenidos-elasticsearch
+    restart: always
+    environment:
+      discovery.type: single-node
+      xpack.security.enabled: "false"
+    mem_limit: 1500m
+    volumes:
+      - contenidos-elasticsearch-data:/usr/share/elasticsearch/data
+    networks:
+      contenidos:
+
+  contenidos-kibana:
+    image: docker.elastic.co/kibana/kibana:9.2.0
+    container_name: contenidos-kibana
+    restart: always
+    environment:
+      ELASTICSEARCH_HOSTS: http://contenidos-elasticsearch:9200
+    depends_on:
+      - contenidos-elasticsearch
+    networks:
+      contenidos:
+
+  contenidos-redis:
+    image: redis:latest
+    container_name: contenidos-redis
+    restart: always
+    command: redis-server --save 20 1 --loglevel warning
+    volumes:
+      - contenidos-redis:/data
+    networks:
+      contenidos:
+
+
+volumes:
+  contenidos-mongodb-data:
+  contenidos-storage-data:
+  contenidos-elasticsearch-data:
+  contenidos-redis:
+
+networks:
+  contenidos:
+  undersounds:
+    external: true
+```
+
+**docker-compose-apigateway.yml**
+```
+services:
+  etcd:
+    image: bitnamilegacy/etcd:latest
+    container_name: etcd
+    environment:
+      ALLOW_NONE_AUTHENTICATION: "yes"
+      ETCD_ADVERTISE_CLIENT_URLS: "http://etcd:2379"
+      ETCD_LISTEN_CLIENT_URLS: "http://0.0.0.0:2379"
+    networks:
+      - apisix
+    volumes:
+      - etcd-data:/bitnami/etcd
+
+  apisix:
+    image: apache/apisix:latest
+    container_name: apisix
+    depends_on:
+      - etcd
+    restart: always
+    volumes:
+      - ./apisix_config.yaml:/usr/local/apisix/conf/config.yaml:ro
+    ports:
+      - "9080:9080"
+    networks:
+      - apisix
+      - undersounds
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  apisix-dashboard:
+    image: apache/apisix-dashboard:latest
+    container_name: apisix-dashboard
+    depends_on:
+      - apisix
+    restart: always
+    ports:
+      - "9000:9000"
+    networks:
+      - apisix
+    volumes:
+      - ./dashboard_config.yaml:/usr/local/apisix-dashboard/conf/conf.yaml:ro
+
+volumes:
+  etcd-data:
+
+networks:
+  apisix:
+  undersounds:
+    external: true
+```
 
 #### Servicio de Compras
 El servicio compras se construye a partir de un **Dockerfile** ubicado en el mismo directorio. 
@@ -243,8 +434,6 @@ services:
       dockerfile: Dockerfile
     container_name: estadisticas
     restart: always
-    ports:
-      - "3300:${PORT}"
     environment:
       PORT: ${PORT}
 
@@ -258,7 +447,13 @@ services:
       USUARIOS_SERVICE_PORT: ${USUARIOS_SERVICE_PORT}
       COMPRAS_SERVICE_PORT: ${COMPRAS_SERVICE_PORT}
       ESTADISTICAS_SERVICE_PORT: ${ESTADISTICAS_SERVICE_PORT}
-      
+
+      SUPABASE_PROJECT_URL: ${SUPABASE_PROJECT_URL}
+      SUPABASE_SERVICE_ROLE_KEY: ${SUPABASE_SERVICE_ROLE_KEY}
+
+      ADMIN_ESTADISTICAS_CORREO: ${ADMIN_ESTADISTICAS_CORREO}
+      ADMIN_ESTADISTICAS_PASSWORD: ${ADMIN_ESTADISTICAS_PASSWORD}
+
       APP_BASE_URL: ${APP_BASE_URL}
 
       REDIS_HOST: ${REDIS_HOST}
@@ -269,8 +464,8 @@ services:
     networks:
       - estadisticas
       - undersounds
-    profiles:
-      - prod
+    #profiles:
+      #- prod
 
   estadisticas-redis:
     image: redis:latest
