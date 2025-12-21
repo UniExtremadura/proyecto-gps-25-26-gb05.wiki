@@ -490,9 +490,6 @@ networks:
 #### Servicio de Frontend
 //TODO
 
-### Arquitectura resultante
-(imagen de arquitectura por redes y subredes en draw.io)
-
 ## Despliegue en Azure
 Para desplegar la arquitectura software, hemos obtado por usar **Coolify**, un *PaaS* de código abierto y autogestionado. Esta herramienta la desplegaremos en el *IaaS* de Microsoft Azure, concretamente usando el servicio de **Máquinas Virtuales**.
 
