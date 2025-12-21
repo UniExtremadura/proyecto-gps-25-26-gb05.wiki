@@ -488,7 +488,20 @@ networks:
 ```
 
 #### Servicio de Frontend
-//TODO
+Se define un servicio *Frontend* cuya imagen se construye a partir del *Docker File* en el directorio actual.
+
+Este servicio inicializa y gestiona toda la parte visual de la página y la comunicación con el backend, por lo que no tiene un Docker Compose complejo y simplemente inicializa un servidor para almacenar el HTML.
+
+```
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:80"
+``
+
 
 ## Despliegue en Azure
 Para desplegar la arquitectura software, hemos obtado por usar **Coolify**, un *PaaS* de código abierto y autogestionado. Esta herramienta la desplegaremos en el *IaaS* de Microsoft Azure, concretamente usando el servicio de **Máquinas Virtuales**.
